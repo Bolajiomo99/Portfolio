@@ -2,36 +2,36 @@
    Two colours: ink on paper, plus one clay accent. Everything else is a tint of those. */
 
 :root {
-  --bg: #f5f1ea;
-  --card: #fbf9f5;
-  --text: #1c1b19;
-  --muted: #5e5a53;
-  --line: rgba(28, 27, 25, 0.14);
-  --accent: #a9431f;
-  --accent-soft: rgba(169, 67, 31, 0.1);
-  --on-accent: #fbf9f5;
-  --shadow: 0 28px 60px -30px rgba(28, 27, 25, 0.45);
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #0a0a0a;
+  --muted: #525252;
+  --line: rgba(0, 0, 0, 0.12);
+  --accent: #0a0a0a;
+  --accent-soft: rgba(0, 0, 0, 0.05);
+  --on-accent: #ffffff;
+  --shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.35);
 
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --arabic: "Tajawal", "Inter", system-ui, sans-serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --arabic: "Tajawal", "Helvetica Neue", Arial, sans-serif;
 
   --container: 1120px;
-  --radius: 16px;
+  --radius: 10px;
   --header-h: 68px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
 [data-theme="dark"] {
-  --bg: #161513;
-  --card: #1f1e1b;
-  --text: #ede8df;
-  --muted: #a8a196;
-  --line: rgba(237, 232, 223, 0.14);
-  --accent: #e2895f;
-  --accent-soft: rgba(226, 137, 95, 0.14);
-  --on-accent: #161513;
-  --shadow: 0 28px 60px -30px rgba(0, 0, 0, 0.8);
+  --bg: #0a0a0a;
+  --card: #0a0a0a;
+  --text: #fafafa;
+  --muted: #a3a3a3;
+  --line: rgba(255, 255, 255, 0.16);
+  --accent: #fafafa;
+  --accent-soft: rgba(255, 255, 255, 0.08);
+  --on-accent: #0a0a0a;
+  --shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.9);
 }
 
 /* ---------- Base ---------- */
@@ -209,7 +209,7 @@ button {
   min-width: 36px;
   padding: 0 10px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 4px;
   font-size: 0.85rem;
   font-weight: 600;
   transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
@@ -258,7 +258,7 @@ button {
   align-items: center;
   gap: 10px;
   padding: 12px 22px;
-  border-radius: 999px;
+  border-radius: 4px;
   font-weight: 600;
   font-size: 0.95rem;
   border: 1px solid transparent;
@@ -288,7 +288,7 @@ button {
   display: inline-block;
   padding: 3px 10px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 4px;
   font-size: 0.8rem;
   color: var(--muted);
   white-space: nowrap;
@@ -299,7 +299,11 @@ button {
   align-items: center;
   gap: 8px;
   font-weight: 600;
-  color: var(--accent);
+}
+
+.text-link span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .text-link i {
@@ -307,8 +311,7 @@ button {
 }
 
 .text-link:hover span {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
 }
 
 /* ---------- Hero ---------- */
@@ -332,7 +335,7 @@ button {
 
 .hero-name {
   font-family: var(--serif);
-  font-weight: 600;
+  font-weight: 700;
   font-size: clamp(2.6rem, 6.2vw, 4.6rem);
   line-height: 1.04;
   letter-spacing: -0.025em;
@@ -341,8 +344,7 @@ button {
 .hero-title {
   margin-top: 14px;
   font-size: clamp(1.1rem, 2vw, 1.35rem);
-  font-weight: 600;
-  color: var(--accent);
+  font-weight: 500;
 }
 
 .hero-description {
@@ -387,7 +389,7 @@ button {
   min-width: 40px;
   height: 40px;
   padding: 0 8px;
-  border-radius: 999px;
+  border-radius: 4px;
   color: var(--muted);
   font-size: 1.05rem;
   transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
@@ -448,10 +450,8 @@ button {
 
 .hero-card-label {
   margin: 20px 0 8px;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--muted);
 }
 
@@ -499,7 +499,7 @@ body[data-lang="ar"] .hero-card-label {
 
 .section-title {
   font-family: var(--serif);
-  font-weight: 600;
+  font-weight: 700;
   font-size: clamp(1.9rem, 3.6vw, 2.7rem);
   line-height: 1.15;
   letter-spacing: -0.02em;
@@ -560,7 +560,7 @@ body[data-lang="ar"] .nav-brand {
   padding-inline-start: 18px;
   border-inline-start: 3px solid var(--accent);
   font-family: var(--serif);
-  font-style: italic;
+  font-weight: 500;
   font-size: 1.2rem;
   line-height: 1.5;
 }
@@ -610,10 +610,8 @@ body[data-lang="ar"] .about-motto {
 }
 
 .fact dt {
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--muted);
 }
 
@@ -667,10 +665,9 @@ body[data-lang="ar"] .fact dt {
 }
 
 .timeline-badge {
-  padding: 1px 10px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  padding: 1px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--text);
   font-size: 0.78rem;
   font-weight: 600;
 }
@@ -798,7 +795,7 @@ body[data-lang="ar"] .fact dt {
 .award-place {
   align-self: flex-start;
   padding: 3px 12px;
-  border-radius: 999px;
+  border-radius: 4px;
   background: var(--accent);
   color: var(--on-accent);
   font-size: 0.82rem;
@@ -874,7 +871,7 @@ body[data-lang="ar"] .fact dt {
   padding: 26px;
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: var(--radius);
   opacity: 0.45;
   transform: scale(0.92);
   transition: transform 0.5s var(--ease), opacity 0.5s var(--ease), box-shadow 0.5s var(--ease);
@@ -897,7 +894,7 @@ body[data-lang="ar"] .fact dt {
   display: block;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 6px;
   border: 1px solid var(--line);
   background: var(--accent-soft);
   align-self: start;
@@ -911,8 +908,15 @@ body[data-lang="ar"] .fact dt {
   transition: transform 0.6s var(--ease);
 }
 
+.slide-media img,
+.slide-media-cube {
+  filter: grayscale(1);
+  transition: filter 0.4s var(--ease), transform 0.6s var(--ease);
+}
+
 .slide.is-active .slide-media:hover img {
   transform: scale(1.03);
+  filter: none;
 }
 
 .slide-side {
@@ -932,15 +936,14 @@ body[data-lang="ar"] .fact dt {
 
 .slide-kicker {
   font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .slide-title {
   margin-top: 4px;
   font-family: var(--serif);
   font-size: 2rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.015em;
 }
@@ -956,10 +959,8 @@ body[data-lang="ar"] .fact dt {
 
 .slide-block h4 {
   margin-bottom: 6px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
+  font-weight: 700;
 }
 
 body[data-lang="ar"] .slide-block h4 {
@@ -990,7 +991,7 @@ body[data-lang="ar"] .slide-block h4 {
   align-items: center;
   gap: 8px;
   padding: 9px 18px;
-  border-radius: 999px;
+  border-radius: 4px;
   background: var(--text);
   color: var(--bg);
   font-size: 0.9rem;
@@ -1090,7 +1091,7 @@ body[data-lang="ar"] .slide-block h4 {
 
 /* The cube keeps its own colours; it just fills the media box. */
 .slide-media-cube {
-  background: #2d3f48;
+  background: #111;
 }
 
 /* ---------- Skills ---------- */
@@ -1102,20 +1103,20 @@ body[data-lang="ar"] .slide-block h4 {
 }
 
 .skill-chip {
-  padding: 7px 14px;
-  border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-  background: var(--accent-soft);
-  color: var(--accent);
+  padding: 7px 13px;
+  border-radius: 4px;
+  border: 1px solid var(--text);
+  background: var(--text);
+  color: var(--bg);
   font-size: 0.92rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.3;
   transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
 }
 
 .skill-chip:hover {
-  background: var(--accent);
-  color: var(--on-accent);
+  background: transparent;
+  color: var(--text);
 }
 
 /* ---------- Contact ---------- */
@@ -1175,7 +1176,7 @@ a.contact-value:hover {
   color: var(--text);
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 6px;
   transition: border-color 0.2s var(--ease);
 }
 
