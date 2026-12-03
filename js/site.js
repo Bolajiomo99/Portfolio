@@ -206,7 +206,7 @@
       const start = performance.now();
       const step = (now) => {
         const t = Math.min((now - start) / 900, 1);
-        el.textContent = String(Math.round(target * (1 - Math.pow(1 - t, 3))));
+        el.textContent = String(Math.round(target * (1 - Math.pow(1 - t, 3)))) + (el.dataset.suffix || "");
         if (t < 1) requestAnimationFrame(step);
       };
       requestAnimationFrame(step);
