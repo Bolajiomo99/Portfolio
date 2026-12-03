@@ -1,111 +1,49 @@
+<!DOCTYPE html>
 <html lang="en" dir="ltr">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Professional Portfolio - Developer CV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolaji Jimoh Adigun — Software Engineer</title>
+  <meta name="description" content="Bolaji Jimoh Adigun, a software engineer in Lagos, Nigeria. Web and mobile products, AI features, and the projects behind them.">
 
-  <!-- Tailwind CSS (CDN for development only) -->
-  <script>
-    // Suppress Tailwind CDN warning
-    if (typeof console !== 'undefined' && console.warn) {
-      const originalWarn = console.warn;
-      console.warn = function(...args) {
-        if (args[0] && typeof args[0] === 'string' && args[0].includes('tailwindcss.com')) {
-          return; // Suppress Tailwind CDN warning
-        }
-        originalWarn.apply(console, args);
-      };
-    }
-  </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/cube.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/cube.css?v=2">
 </head>
 
-<body class="body-main" data-theme="dark" data-lang="en" data-dir="ltr">
+<body class="body-main" data-theme="light" data-lang="en" data-dir="ltr">
 
-  <!-- Loading Screen -->
-  <div class="loader-screen" id="loader">
-    <div class="loader-content">
-      <div class="loader-code-text">
-        <div class="code-line" data-line="1">const portfolio = {</div>
-        <div class="code-line" data-line="2"> loading: true,</div>
-        <div class="code-line" data-line="3"> status: 'initializing...'</div>
-        <div class="code-line" data-line="4">};</div>
-      </div>
-      <div class="loader-spinner-wrapper">
-        <div class="loader-spinner"></div>
-      </div>
-      <div class="loader-progress-wrapper">
-        <div class="loader-progress-bar"></div>
-      </div>
-      <div class="loader-percentage" id="loaderPercent">0%</div>
-    </div>
-  </div>
+  <a class="skip-link" href="#main" data-text-en="Skip to content" data-text-ar="انتقل إلى المحتوى">Skip to content</a>
 
-  <!-- Navigation Header -->
   <header class="main-header" id="header">
-    <nav class="nav-container">
-      <div class="nav-brand">
-        <div class="brand-logo">
-          <span class="logo-bracket">&lt;</span>
-          <span class="logo-text">Dev</span>
-          <span class="logo-bracket">/&gt;</span>
-        </div>
-      </div>
+    <nav class="nav-container" aria-label="Main">
+      <a href="#home" class="nav-brand">Bolajijs</a>
 
       <div class="nav-menu" id="navMenu">
-        <a href="#home" class="nav-link active" data-section="home">
-          <i class="fas fa-home"></i>
-          <span class="nav-text" data-text-en="Home" data-text-ar="الرئيسية">Home</span>
-        </a>
-        <a href="#about" class="nav-link" data-section="about">
-          <i class="fas fa-user"></i>
-          <span class="nav-text" data-text-en="About" data-text-ar="عني">About</span>
-        </a>
-        <a href="#skills" class="nav-link" data-section="skills">
-          <i class="fas fa-code"></i>
-          <span class="nav-text" data-text-en="Skills" data-text-ar="المهارات">Skills</span>
-        </a>
-        <a href="#experience" class="nav-link" data-section="experience">
-          <i class="fas fa-briefcase"></i>
-          <span class="nav-text" data-text-en="Experience" data-text-ar="الخبرة">Experience</span>
-        </a>
-        <a href="#education" class="nav-link" data-section="education">
-          <i class="fas fa-graduation-cap"></i>
-          <span class="nav-text" data-text-en="Education" data-text-ar="التعليم">Education</span>
-        </a>
-        <a href="#projects" class="nav-link" data-section="projects">
-          <i class="fas fa-rocket"></i>
-          <span class="nav-text" data-text-en="Projects" data-text-ar="المشاريع">Projects</span>
-        </a>
-        <a href="#contact" class="nav-link" data-section="contact">
-          <i class="fas fa-envelope"></i>
-          <span class="nav-text" data-text-en="Contact" data-text-ar="التواصل">Contact</span>
-        </a>
+        <a href="#home" class="nav-link active" data-section="home"><span data-text-en="Home" data-text-ar="الرئيسية">Home</span></a>
+        <a href="#about" class="nav-link" data-section="about"><span data-text-en="About" data-text-ar="عني">About</span></a>
+        <a href="#experience" class="nav-link" data-section="experience"><span data-text-en="Experience" data-text-ar="الخبرة">Experience</span></a>
+        <a href="#education" class="nav-link" data-section="education"><span data-text-en="Education" data-text-ar="التعليم">Education</span></a>
+        <a href="#hackathons" class="nav-link" data-section="hackathons"><span data-text-en="Hackathons" data-text-ar="الهاكاثونات">Hackathons</span></a>
+        <a href="#projects" class="nav-link" data-section="projects"><span data-text-en="Projects" data-text-ar="المشاريع">Projects</span></a>
+        <a href="#skills" class="nav-link" data-section="skills"><span data-text-en="Skills" data-text-ar="المهارات">Skills</span></a>
+        <a href="#contact" class="nav-link" data-section="contact"><span data-text-en="Contact" data-text-ar="التواصل">Contact</span></a>
       </div>
 
       <div class="nav-controls">
-        <button class="lang-toggle" id="langToggle" title="Toggle Language">
-          <i class="fas fa-language"></i>
+        <button class="lang-toggle" id="langToggle" type="button" title="Toggle language">
           <span class="lang-text">AR</span>
         </button>
-        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+        <button class="theme-toggle" id="themeToggle" type="button" title="Toggle theme" aria-label="Toggle theme">
           <i class="fas fa-moon"></i>
         </button>
-        <button class="menu-toggle" id="menuToggle" title="Toggle Menu">
+        <button class="menu-toggle" id="menuToggle" type="button" title="Menu" aria-label="Menu" aria-controls="navMenu" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
@@ -114,774 +52,318 @@
     </nav>
   </header>
 
-  <!-- Main Content -->
-  <main class="main-content">
+  <main class="main-content" id="main">
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section id="home" class="hero-section">
-      <div class="hero-background">
-        <div class="code-grid-bg"></div>
-        <div class="floating-particles" id="particles"></div>
-      </div>
-
       <div class="hero-container">
         <div class="hero-content">
-          <div class="hero-greeting">
-            <span class="greeting-text" data-text-en="Hello, I'm" data-text-ar="مرحباً، أنا">Hello, I'm</span>
-            <span class="greeting-cursor">|</span>
-          </div>
+          <p class="hero-greeting" data-text-en="Hello, I'm" data-text-ar="مرحباً، أنا">Hello, I'm</p>
+          <h1 class="hero-name" id="heroName">Bolaji Jimoh Adigun</h1>
+          <p class="hero-title" data-text-en="AI Native Expert Software Engineer" data-text-ar="مهندس برمجيات خبير في الذكاء الاصطناعي">AI Native Expert Software Engineer</p>
 
-          <h1 class="hero-name" id="heroName">
-            <span class="name-prefix">const</span>
-            <span class="name-operator">=</span>
-            <span class="name-value">Bolaji Jimoh Adigun</span>
-            <span class="name-suffix">;</span>
-          </h1>
-
-          <div class="hero-title">
-            <span class="title-prefix">//</span>
-            <span class="title-text" data-text-en="AI Native Expert Software Engineer" data-text-ar="مهندس برمجيات خبير في الذكاء الاصطناعي">AI Native Expert Software Engineer</span>
-          </div>
-
-          <p class="hero-description" data-text-en="Passionate developer creating exceptional digital experiences with modern technologies." data-text-ar="مطور شغوف بإنشاء تجارب رقمية استثنائية باستخدام التقنيات الحديثة.">
-            Passionate developer creating exceptional digital experiences with modern technologies.
+          <p class="hero-description" data-text-en="I build web and mobile products in Lagos, from a banking copilot and a climate assistant to an evidence tool for investigators, and I like taking them from idea to a live link." data-text-ar="أبني منتجات ويب وجوال في لاغوس، من مساعد مصرفي ومساعد للمناخ إلى أداة أدلة للمحققين، وأحب أن آخذها من الفكرة إلى رابط مباشر.">
+            I build web and mobile products in Lagos, from a banking copilot and a climate assistant to an evidence tool for investigators, and I like taking them from idea to a live link.
           </p>
 
-          <div class="hero-focus-grid">
-            <div class="hero-focus-item">
-              <i class="fas fa-brain"></i>
-              <span data-text-en="AI-native products" data-text-ar="منتجات أصيلة بالذكاء الاصطناعي">AI-native products</span>
-            </div>
-            <div class="hero-focus-item">
-              <i class="fas fa-layer-group"></i>
-              <span data-text-en="Full-stack systems" data-text-ar="أنظمة متكاملة">Full-stack systems</span>
-            </div>
-            <div class="hero-focus-item">
-              <i class="fas fa-shield-halved"></i>
-              <span data-text-en="Reliable delivery" data-text-ar="تسليم موثوق">Reliable delivery</span>
-            </div>
-          </div>
+          <ul class="hero-focus">
+            <li data-text-en="AI-native products" data-text-ar="منتجات أصيلة بالذكاء الاصطناعي">AI-native products</li>
+            <li data-text-en="Full-stack systems" data-text-ar="أنظمة متكاملة">Full-stack systems</li>
+            <li data-text-en="Reliable delivery" data-text-ar="تسليم موثوق">Reliable delivery</li>
+          </ul>
 
           <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary">
-              <span data-text-en="Get In Touch" data-text-ar="تواصل معي">Get In Touch</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-            <a href="#projects" class="btn btn-secondary">
+            <a href="#projects" class="btn btn-primary">
               <span data-text-en="View Projects" data-text-ar="عرض المشاريع">View Projects</span>
-              <i class="fas fa-code"></i>
+              <i class="fas fa-arrow-right flip-rtl"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span data-text-en="Get In Touch" data-text-ar="تواصل معي">Get In Touch</span>
             </a>
           </div>
 
           <div class="hero-social">
-            <a href="https://github.com/bolajiomo99" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/bolajijimoh" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://x.com/bolajijimoh83" target="_blank" rel="noopener noreferrer" class="social-icon" title="X (Twitter)">
-              <i class="fab fa-twitter"></i>
-            </a>
-            <a href="https://medium.com/@bolajijimoh8" target="_blank" rel="noopener noreferrer" class="social-icon" title="Medium">
-              <i class="fab fa-medium"></i>
-            </a>
-            <a href="https://codepen.io/Bolaji99" target="_blank" rel="noopener noreferrer" class="social-icon" title="CodePen">
-              <i class="fab fa-codepen"></i>
-            </a>
-            <a href="https://www.kaggle.com/bolajijs" target="_blank" rel="noopener noreferrer" class="social-icon" title="Kaggle">
-              <i class="fab fa-kaggle"></i>
-            </a>
-            <a href="https://zindi.africa/users/BolajiAI" target="_blank" rel="noopener noreferrer" class="social-icon" title="Zindi">
-              <span class="social-mark">Zindi</span>
-            </a>
-            <a href="https://www.ted.com/profiles/17740252" target="_blank" rel="noopener noreferrer" class="social-icon" title="TED">
-              <span class="social-mark social-mark-ted">TED</span>
-            </a>
-            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bolajijimoh8@gmail.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="Email">
-              <i class="fas fa-envelope"></i>
-            </a>
+            <a href="https://github.com/bolajiomo99" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/bolajijimoh" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://x.com/bolajijimoh83" target="_blank" rel="noopener noreferrer" class="social-icon" title="X (Twitter)" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+            <a href="https://medium.com/@bolajijimoh8" target="_blank" rel="noopener noreferrer" class="social-icon" title="Medium" aria-label="Medium"><i class="fab fa-medium"></i></a>
+            <a href="https://codepen.io/Bolaji99" target="_blank" rel="noopener noreferrer" class="social-icon" title="CodePen" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+            <a href="https://www.kaggle.com/bolajijs" target="_blank" rel="noopener noreferrer" class="social-icon" title="Kaggle" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+            <a href="https://zindi.africa/users/BolajiAI" target="_blank" rel="noopener noreferrer" class="social-icon" title="Zindi" aria-label="Zindi"><span class="social-mark">Zindi</span></a>
+            <a href="https://www.ted.com/profiles/17740252" target="_blank" rel="noopener noreferrer" class="social-icon" title="TED" aria-label="TED"><span class="social-mark social-mark-ted">TED</span></a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bolajijimoh8@gmail.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
           </div>
         </div>
 
-        <div class="hero-image-wrapper">
-          <div class="hero-image-container">
-            <div class="profile-image-glow"></div>
-            <div class="profile-image-frame">
-              <div class="profile-image" id="profileImage">
-                <div class="profile-placeholder">
-                  <i class="fas fa-code"></i>
-                </div>
-              </div>
+        <aside class="hero-card" aria-label="Languages and tools">
+          <div class="hero-card-head">
+            <span class="monogram" aria-hidden="true">BJ</span>
+            <div>
+              <p class="hero-card-name">Bolaji Jimoh Adigun</p>
+              <p class="hero-card-place" data-text-en="Lagos, Nigeria" data-text-ar="لاغوس، نيجيريا">Lagos, Nigeria</p>
             </div>
-            <a href="https://pkg.go.dev" target="_blank" rel="noopener noreferrer" class="floating-badge badge-1" title="Go package index — pkg.go.dev">
-              <i class="fab fa-golang"></i>
-              <div class="badge-content">
-                <span class="badge-title">Go</span>
-                <span class="badge-libs">net/http, Goroutines, Gin</span>
-              </div>
-            </a>
-            <a href="https://pypi.org" target="_blank" rel="noopener noreferrer" class="floating-badge badge-2" title="Python package index — PyPI">
-              <i class="fab fa-python"></i>
-              <div class="badge-content">
-                <span class="badge-title">Python</span>
-                <span class="badge-libs">pandas, NumPy, FastAPI</span>
-              </div>
-            </a>
-            <a href="https://www.npmjs.com/package/react" target="_blank" rel="noopener noreferrer" class="floating-badge badge-3" title="React on npm">
-              <i class="fab fa-react"></i>
-              <div class="badge-content">
-                <span class="badge-title">React</span>
-                <span class="badge-libs">Redux, Router, Hooks</span>
-              </div>
-            </a>
-            <a href="https://www.npmjs.com" target="_blank" rel="noopener noreferrer" class="floating-badge badge-4" title="Node.js packages — npm">
-              <i class="fab fa-node-js"></i>
-              <div class="badge-content">
-                <span class="badge-title">Node.js</span>
-                <span class="badge-libs">Express, Socket.io, MongoDB</span>
-              </div>
-            </a>
-            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="floating-badge badge-5" title="JavaScript on MDN">
-              <i class="fab fa-js"></i>
-              <div class="badge-content">
-                <span class="badge-title">JavaScript</span>
-                <span class="badge-libs">ES6+, TypeScript, jQuery</span>
-              </div>
-            </a>
           </div>
-        </div>
+          <p class="hero-card-label" data-text-en="What I work with" data-text-ar="ما أعمل به">What I work with</p>
+          <ul class="tool-list">
+            <li>
+              <a href="https://pkg.go.dev" target="_blank" rel="noopener noreferrer" class="tool-row" title="Go package index — pkg.go.dev">
+                <i class="fab fa-golang"></i>
+                <span class="tool-name">Go</span>
+                <span class="tool-libs">net/http, Goroutines, Gin</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://pypi.org" target="_blank" rel="noopener noreferrer" class="tool-row" title="Python package index — PyPI">
+                <i class="fab fa-python"></i>
+                <span class="tool-name">Python</span>
+                <span class="tool-libs">pandas, NumPy, FastAPI</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com/package/react" target="_blank" rel="noopener noreferrer" class="tool-row" title="React on npm">
+                <i class="fab fa-react"></i>
+                <span class="tool-name">React</span>
+                <span class="tool-libs">Redux, Router, Hooks</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.npmjs.com" target="_blank" rel="noopener noreferrer" class="tool-row" title="Node.js packages — npm">
+                <i class="fab fa-node-js"></i>
+                <span class="tool-name">Node.js</span>
+                <span class="tool-libs">Express, Socket.io, MongoDB</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="tool-row" title="JavaScript on MDN">
+                <i class="fab fa-js"></i>
+                <span class="tool-name">JavaScript</span>
+                <span class="tool-libs">ES6+, TypeScript, jQuery</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
       </div>
-
-      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About">
-        <div class="scroll-mouse">
-          <div class="scroll-wheel"></div>
-        </div>
-        <span class="scroll-text" data-text-en="Scroll Down" data-text-ar="انتقل للأسفل">Scroll Down</span>
-      </a>
     </section>
 
-    <!-- About Section -->
+    <!-- About -->
     <section id="about" class="section about-section">
       <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">01</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="About Me" data-text-ar="عني">About Me</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
-        </div>
+        <h2 class="section-title" data-text-en="About Me" data-text-ar="عني">About Me</h2>
 
         <div class="about-content">
           <div class="about-text-wrapper">
-            <div class="about-intro">
-              <p class="about-text" data-text-en="Combining expertise in programming, real estate, and data analysis, I'm driven by a passion for innovation and sustainability. My strength lies in tackling complex challenges and developing efficient solutions through critical thinking and problem-solving skills. I specialize in PropTech, integrating cutting-edge technology into real estate practices. Committed to the Sustainable Development Goals, I strive to ensure my work contributes positively to our shared future." data-text-ar="أجمع بين الخبرة في البرمجة والعقارات وتحليل البيانات، مدفوعاً بشغف الابتكار والاستدامة. تكمن قوتي في مواجهة التحديات المعقدة وتطوير حلول فعّالة من خلال التفكير النقدي ومهارات حل المشكلات. أتخصص في PropTech، حيث أدمج أحدث التقنيات في ممارسات القطاع العقاري. ملتزم بأهداف التنمية المستدامة، وأسعى لأن يُسهم عملي إيجاباً في مستقبلنا المشترك.">
-                Combining expertise in programming, real estate, and data analysis, I'm driven by a passion for innovation and sustainability. My strength lies in tackling complex challenges and developing efficient solutions through critical thinking and problem-solving skills. I specialize in PropTech, integrating cutting-edge technology into real estate practices. Committed to the Sustainable Development Goals, I strive to ensure my work contributes positively to our shared future.
-              </p>
-              <p class="about-motto" data-text-en="&ldquo;Early is on time, on time is late, and being late is unacceptable.&rdquo;" data-text-ar="«المبكر في الموعد، وفي الموعد يعني متأخراً، والتأخير غير مقبول.»">
-                &ldquo;Early is on time, on time is late, and being late is unacceptable.&rdquo;
-              </p>
-              <p class="about-text" data-text-en="I'm a passionate Full Stack Developer with over 5 years of experience in building modern web applications and mobile solutions. I specialize in JavaScript technologies, React, Node.js, and creating beautiful user interfaces." data-text-ar="أنا مطور Full Stack شغوف مع أكثر من 5 سنوات من الخبرة في بناء تطبيقات الويب الحديثة والحلول الجوالة. أتخصص في تقنيات JavaScript، React، Node.js، وإنشاء واجهات مستخدم جميلة.">
-                I'm a passionate Full Stack Developer with over 5 years of experience in building modern web applications and mobile solutions. I specialize in JavaScript technologies, React, Node.js, and creating beautiful user interfaces.
-              </p>
-            </div>
+            <p class="about-text" data-text-en="Combining expertise in programming, real estate, and data analysis, I'm driven by a passion for innovation and sustainability. My strength lies in tackling complex challenges and developing efficient solutions through critical thinking and problem-solving skills. I specialize in PropTech, integrating cutting-edge technology into real estate practices. Committed to the Sustainable Development Goals, I strive to ensure my work contributes positively to our shared future." data-text-ar="أجمع بين الخبرة في البرمجة والعقارات وتحليل البيانات، مدفوعاً بشغف الابتكار والاستدامة. تكمن قوتي في مواجهة التحديات المعقدة وتطوير حلول فعّالة من خلال التفكير النقدي ومهارات حل المشكلات. أتخصص في PropTech، حيث أدمج أحدث التقنيات في ممارسات القطاع العقاري. ملتزم بأهداف التنمية المستدامة، وأسعى لأن يُسهم عملي إيجاباً في مستقبلنا المشترك.">
+              Combining expertise in programming, real estate, and data analysis, I'm driven by a passion for innovation and sustainability. My strength lies in tackling complex challenges and developing efficient solutions through critical thinking and problem-solving skills. I specialize in PropTech, integrating cutting-edge technology into real estate practices. Committed to the Sustainable Development Goals, I strive to ensure my work contributes positively to our shared future.
+            </p>
+            <blockquote class="about-motto" data-text-en="&ldquo;Early is on time, on time is late, and being late is unacceptable.&rdquo;" data-text-ar="«المبكر في الموعد، وفي الموعد يعني متأخراً، والتأخير غير مقبول.»">
+              &ldquo;Early is on time, on time is late, and being late is unacceptable.&rdquo;
+            </blockquote>
+            <p class="about-text" data-text-en="I'm a passionate Full Stack Developer with over 3 years of experience in building modern web applications and mobile solutions. I specialize in JavaScript technologies, React, Node.js, and creating beautiful user interfaces." data-text-ar="أنا مطور Full Stack شغوف مع أكثر من 3 سنوات من الخبرة في بناء تطبيقات الويب الحديثة والحلول الجوالة. أتخصص في تقنيات JavaScript، React، Node.js، وإنشاء واجهات مستخدم جميلة.">
+              I'm a passionate Full Stack Developer with over 3 years of experience in building modern web applications and mobile solutions. I specialize in JavaScript technologies, React, Node.js, and creating beautiful user interfaces.
+            </p>
 
             <div class="about-stats">
               <div class="stat-item">
-                <div class="stat-number" data-count="3">0</div>
-                <div class="stat-label" data-text-en="Projects" data-text-ar="مشروع">Projects</div>
+                <div class="stat-number" data-count="8">8</div>
+                <div class="stat-label" data-text-en="Projects" data-text-ar="مشاريع">Projects</div>
               </div>
               <div class="stat-item">
-                <div class="stat-number" data-count="5">0</div>
+                <div class="stat-number" data-count="3">3</div>
                 <div class="stat-label" data-text-en="Years Experience" data-text-ar="سنوات خبرة">Years Experience</div>
               </div>
               <div class="stat-item">
-                <div class="stat-number" data-count="5">0</div>
+                <div class="stat-number" data-count="2">2</div>
                 <div class="stat-label" data-text-en="Happy Clients" data-text-ar="عميل سعيد">Happy Clients</div>
               </div>
             </div>
           </div>
 
-          <div class="about-image-wrapper">
-            <div class="about-image-container">
-              <div class="code-block">
-                <div class="code-line">
-                  <span class="code-keyword">const</span>
-                  <span class="code-variable">developer</span>
-                  <span class="code-operator">=</span>
-                  <span class="code-brace">{</span>
-                </div>
-                <div class="code-line indent">
-                  <span class="code-property">name</span>
-                  <span class="code-operator">:</span>
-                  <span class="code-string">'Developer'</span>
-                  <span class="code-comma">,</span>
-                </div>
-                <div class="code-line indent">
-                  <span class="code-property">skills</span>
-                  <span class="code-operator">:</span>
-                  <span class="code-bracket">[</span>
-                  <span class="code-string">'React'</span>
-                  <span class="code-comma">,</span>
-                  <span class="code-string">'Node.js'</span>
-                  <span class="code-comma">,</span>
-                  <span class="code-string">'TypeScript'</span>
-                  <span class="code-bracket">]</span>
-                  <span class="code-comma">,</span>
-                </div>
-                <div class="code-line indent">
-                  <span class="code-property">passion</span>
-                  <span class="code-operator">:</span>
-                  <span class="code-string">'Coding'</span>
-                </div>
-                <div class="code-line">
-                  <span class="code-brace">}</span>
-                  <span class="code-semicolon">;</span>
-                </div>
-              </div>
+          <dl class="facts-card">
+            <div class="fact">
+              <dt data-text-en="Based in" data-text-ar="مقيم في">Based in</dt>
+              <dd data-text-en="Lagos, Nigeria" data-text-ar="لاغوس، نيجيريا">Lagos, Nigeria</dd>
             </div>
-          </div>
+            <div class="fact">
+              <dt data-text-en="Right now" data-text-ar="حالياً">Right now</dt>
+              <dd data-text-en="Learn2Earn fellow (AI Native track) and FlyRank AI intern" data-text-ar="زميل في Learn2Earn (مسار الذكاء الاصطناعي) ومتدرب في FlyRank AI">Learn2Earn fellow (AI Native track) and FlyRank AI intern</dd>
+            </div>
+            <div class="fact">
+              <dt data-text-en="Recent win" data-text-ar="آخر إنجاز">Recent win</dt>
+              <dd data-text-en="1st place, NASA Space Apps Lagos, with Team Omi" data-text-ar="المركز الأول في تحدي ناسا Space Apps بلاغوس مع فريق Omi">1st place, NASA Space Apps Lagos, with Team Omi</dd>
+            </div>
+            <div class="fact">
+              <dt data-text-en="Background" data-text-ar="الخلفية">Background</dt>
+              <dd data-text-en="BSc Estate Management (UNILAG), OND Maths &amp; Statistics (YabaTech)" data-text-ar="بكالوريوس إدارة العقارات (جامعة لاغوس)، دبلوم الرياضيات والإحصاء (يابا تك)">BSc Estate Management (UNILAG), OND Maths &amp; Statistics (YabaTech)</dd>
+            </div>
+            <div class="fact">
+              <dt data-text-en="Languages" data-text-ar="اللغات">Languages</dt>
+              <dd data-text-en="English, Yoruba, Arabic, Spanish, French" data-text-ar="الإنجليزية، اليوروبا، العربية، الإسبانية، الفرنسية">English, Yoruba, Arabic, Spanish, French</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section skills-section">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">02</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="Skills" data-text-ar="المهارات">Skills</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
-        </div>
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h3 class="category-title" data-text-en="AI & Intelligent Systems" data-text-ar="الذكاء الاصطناعي والأنظمة الذكية">AI &amp; Intelligent Systems</h3>
-            <p class="category-description" data-text-en="Designing practical AI features and data-informed software that can be integrated into reliable products." data-text-ar="تصميم ميزات ذكاء اصطناعي عملية وبرمجيات مبنية على البيانات يمكن دمجها في منتجات موثوقة.">Designing practical AI features and data-informed software that can be integrated into reliable products.</p>
-            <div class="skill-items">
-              <div class="skill-item" data-skill="Python" data-percent="85">
-                <div class="skill-header">
-                  <span class="skill-name">Python</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="AI Integration" data-percent="80">
-                <div class="skill-header">
-                  <span class="skill-name" data-text-en="AI Integration" data-text-ar="دمج الذكاء الاصطناعي">AI Integration</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Data Analysis" data-percent="82">
-                <div class="skill-header">
-                  <span class="skill-name" data-text-en="Data Analysis" data-text-ar="تحليل البيانات">Data Analysis</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Data Structures" data-percent="88">
-                <div class="skill-header">
-                  <span class="skill-name" data-text-en="Data Structures" data-text-ar="هياكل البيانات">Data Structures</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="category-title" data-text-en="Frontend Engineering" data-text-ar="هندسة الواجهة الأمامية">Frontend Engineering</h3>
-            <p class="category-description" data-text-en="Building accessible, responsive interfaces with clear state, reusable components and a strong user experience." data-text-ar="بناء واجهات سهلة الوصول ومتجاوبة بمكونات قابلة لإعادة الاستخدام وتجربة مستخدم قوية.">Building accessible, responsive interfaces with clear state, reusable components and a strong user experience.</p>
-            <div class="skill-items">
-              <div class="skill-item" data-skill="React" data-percent="95">
-                <div class="skill-header"><span class="skill-name">React</span><span class="skill-percent">0%</span></div>
-                <div class="skill-bar"><div class="skill-progress"></div></div>
-              </div>
-              <div class="skill-item" data-skill="TypeScript" data-percent="90">
-                <div class="skill-header"><span class="skill-name">TypeScript</span><span class="skill-percent">0%</span></div>
-                <div class="skill-bar"><div class="skill-progress"></div></div>
-              </div>
-              <div class="skill-item" data-skill="Next.js" data-percent="88">
-                <div class="skill-header"><span class="skill-name">Next.js</span><span class="skill-percent">0%</span></div>
-                <div class="skill-bar"><div class="skill-progress"></div></div>
-              </div>
-              <div class="skill-item" data-skill="Vue.js" data-percent="85">
-                <div class="skill-header"><span class="skill-name">Vue.js</span><span class="skill-percent">0%</span></div>
-                <div class="skill-bar"><div class="skill-progress"></div></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="category-title" data-text-en="Backend" data-text-ar="الخلفية">Backend</h3>
-            <p class="category-description" data-text-en="Developing APIs and server-side services with attention to performance, maintainability and data integrity." data-text-ar="تطوير واجهات برمجية وخدمات خلفية مع الاهتمام بالأداء وقابلية الصيانة وسلامة البيانات.">Developing APIs and server-side services with attention to performance, maintainability and data integrity.</p>
-            <div class="skill-items">
-              <div class="skill-item" data-skill="Go (Golang)" data-percent="88">
-                <div class="skill-header">
-                  <span class="skill-name">Go (Golang)</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Python" data-percent="85">
-                <div class="skill-header">
-                  <span class="skill-name">Python</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Node.js" data-percent="92">
-                <div class="skill-header">
-                  <span class="skill-name">Node.js</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Express" data-percent="90">
-                <div class="skill-header">
-                  <span class="skill-name">Express</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="MongoDB" data-percent="85">
-                <div class="skill-header">
-                  <span class="skill-name">MongoDB</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="PostgreSQL" data-percent="80">
-                <div class="skill-header">
-                  <span class="skill-name">PostgreSQL</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-category">
-            <h3 class="category-title" data-text-en="Cloud, DevOps & Tools" data-text-ar="السحابة وDevOps والأدوات">Cloud, DevOps &amp; Tools</h3>
-            <p class="category-description" data-text-en="Using dependable tooling and Linux-based workflows to ship, test and operate software with confidence." data-text-ar="استخدام أدوات موثوقة وسير عمل مبني على Linux لتطوير البرمجيات واختبارها وتشغيلها بثقة.">Using dependable tooling and Linux-based workflows to ship, test and operate software with confidence.</p>
-            <div class="skill-items">
-              <div class="skill-item" data-skill="Data Structures" data-percent="88">
-                <div class="skill-header">
-                  <span class="skill-name" data-text-en="Data Structures" data-text-ar="هياكل البيانات">Data Structures</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Linux" data-percent="85">
-                <div class="skill-header">
-                  <span class="skill-name">Linux</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Bash" data-percent="82">
-                <div class="skill-header">
-                  <span class="skill-name">Bash</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Git" data-percent="95">
-                <div class="skill-header">
-                  <span class="skill-name">Git</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Docker" data-percent="75">
-                <div class="skill-header">
-                  <span class="skill-name">Docker</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="AWS" data-percent="70">
-                <div class="skill-header">
-                  <span class="skill-name">AWS</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Figma" data-percent="88">
-                <div class="skill-header">
-                  <span class="skill-name">Figma</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="Cybersecurity" data-percent="70">
-                <div class="skill-header">
-                  <span class="skill-name">Cybersecurity</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-              <div class="skill-item" data-skill="DevOps" data-percent="75">
-                <div class="skill-header">
-                  <span class="skill-name">DevOps</span>
-                  <span class="skill-percent">0%</span>
-                </div>
-                <div class="skill-bar">
-                  <div class="skill-progress"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience Section -->
+    <!-- Experience -->
     <section id="experience" class="section experience-section">
       <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">03</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="Experience" data-text-ar="الخبرة">Experience</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
-        </div>
+        <h2 class="section-title" data-text-en="Experience" data-text-ar="الخبرة">Experience</h2>
 
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">July 2026 - Present</div>
-                <div class="timeline-badge">Current</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Backend AI Engineer — Intern" data-text-ar="مهندس ذكاء اصطناعي للواجهة الخلفية — متدرب">Backend AI Engineer &mdash; Intern</h3>
-              <div class="timeline-company">
-                <i class="fas fa-robot"></i>
-                FlyRank AI
-              </div>
-              <p class="timeline-description" data-text-en="Interning at FlyRank AI with a focus on Backend AI Engineering, building and integrating intelligent systems on the server side. Lagos State, Nigeria." data-text-ar="متدرب في FlyRank AI مع التركيز على هندسة الذكاء الاصطناعي للواجهة الخلفية، وبناء ودمج الأنظمة الذكية على جانب الخادم. ولاية لاغوس، نيجيريا.">
-                Interning at FlyRank AI with a focus on Backend AI Engineering, building and integrating intelligent systems on the server side. Lagos State, Nigeria.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Python</span>
-                <span class="tag">AI</span>
-                <span class="tag">Backend</span>
-              </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-year">July 2026 - Present</span>
+              <span class="timeline-badge" data-text-en="Current" data-text-ar="حالي">Current</span>
             </div>
-          </div>
+            <h3 class="timeline-title" data-text-en="Backend AI Engineer — Intern (self-paced training)" data-text-ar="مهندس ذكاء اصطناعي للواجهة الخلفية — متدرب (تدريب ذاتي الوتيرة)">Backend AI Engineer &mdash; Intern (self-paced training)</h3>
+            <p class="timeline-company"><i class="fas fa-robot"></i> FlyRank AI</p>
+            <p class="timeline-description" data-text-en="A self-paced training internship at FlyRank AI focused on Backend AI Engineering: building and integrating intelligent systems on the server side. Lagos State, Nigeria." data-text-ar="تدريب ذاتي الوتيرة في FlyRank AI يركّز على هندسة الذكاء الاصطناعي للواجهة الخلفية: بناء الأنظمة الذكية ودمجها على جانب الخادم. ولاية لاغوس، نيجيريا.">
+              A self-paced training internship at FlyRank AI focused on Backend AI Engineering: building and integrating intelligent systems on the server side. Lagos State, Nigeria.
+            </p>
+            <p class="timeline-sub" data-text-en="A typical day" data-text-ar="يوم نموذجي">A typical day</p>
+            <ul class="timeline-achievements">
+              <li data-text-en="Work through the day's backend AI module and log what I finished and where I got stuck." data-text-ar="أنجز وحدة اليوم في هندسة الذكاء الاصطناعي الخلفية وأدوّن ما أنهيته وأين تعثرت.">Work through the day's backend AI module and log what I finished and where I got stuck.</li>
+              <li data-text-en="Build and test a small Python API service that calls a language model, with input validation and error handling." data-text-ar="أبني خدمة واجهة برمجية صغيرة بـ Python تستدعي نموذجاً لغوياً، مع التحقق من المدخلات ومعالجة الأخطاء، ثم أختبرها.">Build and test a small Python API service that calls a language model, with input validation and error handling.</li>
+              <li data-text-en="Practise retrieval and prompt design, checking the model's answers against test cases." data-text-ar="أتدرّب على الاسترجاع وتصميم التعليمات، وأتحقق من إجابات النموذج مقابل حالات اختبار.">Practise retrieval and prompt design, checking the model's answers against test cases.</li>
+              <li data-text-en="Write tests and a short note on what I built, then review feedback and improve it the next day." data-text-ar="أكتب الاختبارات وملاحظة قصيرة عمّا بنيته، ثم أراجع الملاحظات وأحسّنه في اليوم التالي.">Write tests and a short note on what I built, then review feedback and improve it the next day.</li>
+            </ul>
+            <div class="timeline-tags"><span class="tag">Python</span><span class="tag">AI</span><span class="tag">Backend</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">February 2026 - Present</div>
-                <div class="timeline-badge">Current</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Software Engineer Fellow (AI Native Track)" data-text-ar="زميل هندسة برمجيات (مسار الذكاء الاصطناعي)">Software Engineer Fellow (AI Native Track)</h3>
-              <div class="timeline-company">
-                <i class="fas fa-brain"></i>
-                Learn2Earn NG
-              </div>
-              <p class="timeline-description" data-text-en="Selected as a Fellow at Learn2Earn, an elite technical accelerator bridging core software engineering and advanced artificial intelligence. The fellowship focuses on building, deploying and scaling intelligent systems from the ground up." data-text-ar="تم اختياري كزميل في Learn2Earn، وهو مسرّع تقني متميز يربط بين هندسة البرمجيات الأساسية والذكاء الاصطناعي المتقدم. تركز الزمالة على بناء ونشر وتوسيع الأنظمة الذكية من الصفر.">
-                Selected as a Fellow at Learn2Earn, an elite technical accelerator bridging core software engineering and advanced artificial intelligence. The fellowship focuses on building, deploying and scaling intelligent systems from the ground up.
-              </p>
-              <div class="timeline-achievements">
-                <div class="achievement-item">
-                  <i class="fas fa-check-circle"></i>
-                  <span data-text-en="Completed Stanford University's Code in Place Python curriculum" data-text-ar="أكملت منهج Code in Place للغة Python من جامعة ستانفورد">Completed Stanford University's Code in Place Python curriculum</span>
-                </div>
-                <div class="achievement-item">
-                  <i class="fas fa-check-circle"></i>
-                  <span data-text-en="Built automated data processing tools" data-text-ar="بنيت أدوات آلية لمعالجة البيانات">Built automated data processing tools</span>
-                </div>
-              </div>
-              <div class="timeline-tags">
-                <span class="tag">Python</span>
-                <span class="tag">AI</span>
-                <span class="tag">Data Structures</span>
-              </div>
+          <li class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-year">February 2026 - Present</span>
+              <span class="timeline-badge" data-text-en="Current" data-text-ar="حالي">Current</span>
             </div>
-          </div>
+            <h3 class="timeline-title" data-text-en="Software Engineer Fellow (AI Native Track)" data-text-ar="زميل هندسة برمجيات (مسار الذكاء الاصطناعي)">Software Engineer Fellow (AI Native Track)</h3>
+            <p class="timeline-company"><i class="fas fa-brain"></i> Learn2Earn NG</p>
+            <p class="timeline-description" data-text-en="Selected as a Fellow at Learn2Earn, an elite technical accelerator bridging core software engineering and advanced artificial intelligence. The fellowship focuses on building, deploying and scaling intelligent systems from the ground up." data-text-ar="تم اختياري كزميل في Learn2Earn، وهو مسرّع تقني متميز يربط بين هندسة البرمجيات الأساسية والذكاء الاصطناعي المتقدم. تركز الزمالة على بناء ونشر وتوسيع الأنظمة الذكية من الصفر.">
+              Selected as a Fellow at Learn2Earn, an elite technical accelerator bridging core software engineering and advanced artificial intelligence. The fellowship focuses on building, deploying and scaling intelligent systems from the ground up.
+            </p>
+            <ul class="timeline-achievements">
+              <li data-text-en="Completed Stanford University's Code in Place Python curriculum" data-text-ar="أكملت منهج Code in Place للغة Python من جامعة ستانفورد">Completed Stanford University's Code in Place Python curriculum</li>
+              <li data-text-en="Built automated data processing tools" data-text-ar="بنيت أدوات آلية لمعالجة البيانات">Built automated data processing tools</li>
+            </ul>
+            <div class="timeline-tags"><span class="tag">Python</span><span class="tag">AI</span><span class="tag">Data Structures</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">November 2025 - December 2025</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Piscine (GoLang)" data-text-ar="بيسين (لغة Go)">Piscine (GoLang)</h3>
-              <div class="timeline-company">
-                <i class="fas fa-code"></i>
-                Learn2Earn NG
-              </div>
-              <p class="timeline-description" data-text-en="Developed and optimised server-side applications in Go, leveraging its concurrency model for efficient performance. Authored Bash scripts to automate system tasks and manage environment configurations, with collaborative version control on Gitea." data-text-ar="طوّرت وحسّنت تطبيقات من جانب الخادم بلغة Go، مستفيداً من نموذج التزامن فيها لأداء فعّال. كتبت نصوص Bash لأتمتة مهام النظام وإدارة إعدادات البيئة، مع إدارة إصدارات تعاونية عبر Gitea.">
-                Developed and optimised server-side applications in Go, leveraging its concurrency model for efficient performance. Authored Bash scripts to automate system tasks and manage environment configurations, with collaborative version control on Gitea.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Go</span>
-                <span class="tag">Bash</span>
-                <span class="tag">Linux</span>
-                <span class="tag">Git</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">November 2025 - December 2025</span></div>
+            <h3 class="timeline-title" data-text-en="Piscine (GoLang)" data-text-ar="بيسين (لغة Go)">Piscine (GoLang)</h3>
+            <p class="timeline-company"><i class="fas fa-code"></i> Learn2Earn NG</p>
+            <p class="timeline-description" data-text-en="Developed and optimised server-side applications in Go, leveraging its concurrency model for efficient performance. Authored Bash scripts to automate system tasks and manage environment configurations, with collaborative version control on Gitea." data-text-ar="طوّرت وحسّنت تطبيقات من جانب الخادم بلغة Go، مستفيداً من نموذج التزامن فيها لأداء فعّال. كتبت نصوص Bash لأتمتة مهام النظام وإدارة إعدادات البيئة، مع إدارة إصدارات تعاونية عبر Gitea.">
+              Developed and optimised server-side applications in Go, leveraging its concurrency model for efficient performance. Authored Bash scripts to automate system tasks and manage environment configurations, with collaborative version control on Gitea.
+            </p>
+            <div class="timeline-tags"><span class="tag">Go</span><span class="tag">Bash</span><span class="tag">Linux</span><span class="tag">Git</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">October 2024 - January 2025</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Assistant Research Analyst" data-text-ar="مساعد محلل أبحاث">Assistant Research Analyst</h3>
-              <div class="timeline-company">
-                <i class="fas fa-flask"></i>
-                UNILAG CHSD
-              </div>
-              <p class="timeline-description" data-text-en="Research and data analysis at the University of Lagos Centre for Housing and Sustainable Development. Lagos State, Nigeria." data-text-ar="أبحاث وتحليل بيانات في مركز الإسكان والتنمية المستدامة بجامعة لاغوس. ولاية لاغوس، نيجيريا.">
-                Research and data analysis at the University of Lagos Centre for Housing and Sustainable Development. Lagos State, Nigeria.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Data Analysis</span>
-                <span class="tag">Research</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">October 2024 - January 2025</span></div>
+            <h3 class="timeline-title" data-text-en="Assistant Research Analyst" data-text-ar="مساعد محلل أبحاث">Assistant Research Analyst</h3>
+            <p class="timeline-company"><i class="fas fa-flask"></i> UNILAG CHSD</p>
+            <p class="timeline-description" data-text-en="Research and data analysis at the University of Lagos Centre for Housing and Sustainable Development. Lagos State, Nigeria." data-text-ar="أبحاث وتحليل بيانات في مركز الإسكان والتنمية المستدامة بجامعة لاغوس. ولاية لاغوس، نيجيريا.">
+              Research and data analysis at the University of Lagos Centre for Housing and Sustainable Development. Lagos State, Nigeria.
+            </p>
+            <div class="timeline-tags"><span class="tag">Data Analysis</span><span class="tag">Research</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">June 2022 - Present</div>
-                <div class="timeline-badge">Current</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Pioneer Digital Resident" data-text-ar="مقيم رقمي رائد">Pioneer Digital Resident</h3>
-              <div class="timeline-company">
-                <i class="fas fa-globe-africa"></i>
-                Itana
-              </div>
-              <p class="timeline-description" data-text-en="Establishing a business entity in Nigeria's Digital Zone. In partnership with the Federal Government of Nigeria, Itana is building a business jurisdiction for digital, technology, finance and service-based businesses to scale globally." data-text-ar="تأسيس كيان تجاري في المنطقة الرقمية بنيجيريا. بالشراكة مع الحكومة الفيدرالية النيجيرية، تبني Itana بيئة أعمال للشركات الرقمية والتقنية والمالية والخدمية للتوسع عالمياً.">
-                Establishing a business entity in Nigeria's Digital Zone. In partnership with the Federal Government of Nigeria, Itana is building a business jurisdiction for digital, technology, finance and service-based businesses to scale globally.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Digital Business</span>
-                <span class="tag">PropTech</span>
-              </div>
+          <li class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-year">June 2022 - Present</span>
+              <span class="timeline-badge" data-text-en="Current" data-text-ar="حالي">Current</span>
             </div>
-          </div>
+            <h3 class="timeline-title" data-text-en="Pioneer Digital Resident" data-text-ar="مقيم رقمي رائد">Pioneer Digital Resident</h3>
+            <p class="timeline-company"><i class="fas fa-globe-africa"></i> Itana</p>
+            <p class="timeline-description" data-text-en="Establishing a business entity in Nigeria's Digital Zone. In partnership with the Federal Government of Nigeria, Itana is building a business jurisdiction for digital, technology, finance and service-based businesses to scale globally." data-text-ar="تأسيس كيان تجاري في المنطقة الرقمية بنيجيريا. بالشراكة مع الحكومة الفيدرالية النيجيرية، تبني Itana بيئة أعمال للشركات الرقمية والتقنية والمالية والخدمية للتوسع عالمياً.">
+              Establishing a business entity in Nigeria's Digital Zone. In partnership with the Federal Government of Nigeria, Itana is building a business jurisdiction for digital, technology, finance and service-based businesses to scale globally.
+            </p>
+            <div class="timeline-tags"><span class="tag">Digital Business</span><span class="tag">PropTech</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">July 2020 - September 2024</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Software Developer" data-text-ar="مطور برمجيات">Software Developer</h3>
-              <div class="timeline-company">
-                <i class="fas fa-chalkboard-teacher"></i>
-                Techvarsity Nigeria
-              </div>
-              <p class="timeline-description" data-text-en="Teaching and building web applications, Android applications and other software over four years. Lagos State, Nigeria." data-text-ar="التدريس وبناء تطبيقات الويب وتطبيقات أندرويد وبرمجيات أخرى على مدى أربع سنوات. ولاية لاغوس، نيجيريا.">
-                Teaching and building web applications, Android applications and other software over four years. Lagos State, Nigeria.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Web Development</span>
-                <span class="tag">Android</span>
-                <span class="tag">Teaching</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">July 2020 - September 2024</span></div>
+            <h3 class="timeline-title" data-text-en="Software Developer" data-text-ar="مطور برمجيات">Software Developer</h3>
+            <p class="timeline-company"><i class="fas fa-chalkboard-teacher"></i> Techvarsity Nigeria</p>
+            <p class="timeline-description" data-text-en="Teaching and building web applications, Android applications and other software over four years. Lagos State, Nigeria." data-text-ar="التدريس وبناء تطبيقات الويب وتطبيقات أندرويد وبرمجيات أخرى على مدى أربع سنوات. ولاية لاغوس، نيجيريا.">
+              Teaching and building web applications, Android applications and other software over four years. Lagos State, Nigeria.
+            </p>
+            <div class="timeline-tags"><span class="tag">Web Development</span><span class="tag">Android</span><span class="tag">Teaching</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">July 2014 - August 2016</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Front-End Developer" data-text-ar="مطور واجهة أمامية">Front-End Developer</h3>
-              <div class="timeline-company">
-                <i class="fas fa-network-wired"></i>
-                Terahertz Network Technology
-              </div>
-              <p class="timeline-description" data-text-en="Built and maintained front-end interfaces for web projects. Lagos State, Nigeria." data-text-ar="بنيت وصنت واجهات أمامية لمشاريع ويب. ولاية لاغوس، نيجيريا.">
-                Built and maintained front-end interfaces for web projects. Lagos State, Nigeria.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">HTML</span>
-                <span class="tag">CSS</span>
-                <span class="tag">JavaScript</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">July 2014 - August 2016</span></div>
+            <h3 class="timeline-title" data-text-en="Front-End Developer" data-text-ar="مطور واجهة أمامية">Front-End Developer</h3>
+            <p class="timeline-company"><i class="fas fa-network-wired"></i> Terahertz Network Technology</p>
+            <p class="timeline-description" data-text-en="Built and maintained front-end interfaces for web projects. Lagos State, Nigeria." data-text-ar="بنيت وصنت واجهات أمامية لمشاريع ويب. ولاية لاغوس، نيجيريا.">
+              Built and maintained front-end interfaces for web projects. Lagos State, Nigeria.
+            </p>
+            <div class="timeline-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">April 2014 - July 2014</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Data Analyst" data-text-ar="محلل بيانات">Data Analyst</h3>
-              <div class="timeline-company">
-                <i class="fas fa-chart-line"></i>
-                Kolket
-              </div>
-              <p class="timeline-description" data-text-en="Data analysis work based at the University of Lagos." data-text-ar="أعمال تحليل بيانات في جامعة لاغوس.">
-                Data analysis work based at the University of Lagos.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Data Analysis</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">April 2014 - July 2014</span></div>
+            <h3 class="timeline-title" data-text-en="Data Analyst" data-text-ar="محلل بيانات">Data Analyst</h3>
+            <p class="timeline-company"><i class="fas fa-chart-line"></i> Kolket</p>
+            <p class="timeline-description" data-text-en="Data analysis work based at the University of Lagos." data-text-ar="أعمال تحليل بيانات في جامعة لاغوس.">
+              Data analysis work based at the University of Lagos.
+            </p>
+            <div class="timeline-tags"><span class="tag">Data Analysis</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">January 2019 - Present</div>
-                <div class="timeline-badge">Current</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Real Estate Broker" data-text-ar="وسيط عقاري">Real Estate Broker</h3>
-              <div class="timeline-company">
-                <i class="fas fa-house-user"></i>
-                Misa LTD
-              </div>
-              <p class="timeline-description" data-text-en="Land sales, leasing and residential rentals. 46B Gloval Road." data-text-ar="بيع الأراضي والتأجير والإيجارات السكنية. 46B جلوفال رود.">
-                Land sales, leasing and residential rentals. 46B Gloval Road.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Real Estate</span>
-              </div>
+          <li class="timeline-item">
+            <div class="timeline-header">
+              <span class="timeline-year">January 2019 - Present</span>
+              <span class="timeline-badge" data-text-en="Current" data-text-ar="حالي">Current</span>
             </div>
-          </div>
+            <h3 class="timeline-title" data-text-en="Real Estate Broker" data-text-ar="وسيط عقاري">Real Estate Broker</h3>
+            <p class="timeline-company"><i class="fas fa-house-user"></i> Misa LTD</p>
+            <p class="timeline-description" data-text-en="Land sales, leasing and residential rentals. 46B Gloval Road." data-text-ar="بيع الأراضي والتأجير والإيجارات السكنية. 46B جلوفال رود.">
+              Land sales, leasing and residential rentals. 46B Gloval Road.
+            </p>
+            <div class="timeline-tags"><span class="tag">Real Estate</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">April 2024 - September 2024</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Estate Surveyor" data-text-ar="مساح عقاري">Estate Surveyor</h3>
-              <div class="timeline-company">
-                <i class="fas fa-ruler-combined"></i>
-                A. C. Otegbulu &amp; Partners
-              </div>
-              <p class="timeline-description" data-text-en="Estate surveying and valuation. Lagos Island, Lagos State, Nigeria." data-text-ar="المساحة والتقييم العقاري. جزيرة لاغوس، ولاية لاغوس، نيجيريا.">
-                Estate surveying and valuation. Lagos Island, Lagos State, Nigeria.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Estate Management</span>
-                <span class="tag">Valuation</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">April 2024 - September 2024</span></div>
+            <h3 class="timeline-title" data-text-en="Estate Surveyor" data-text-ar="مساح عقاري">Estate Surveyor</h3>
+            <p class="timeline-company"><i class="fas fa-ruler-combined"></i> A. C. Otegbulu &amp; Partners</p>
+            <p class="timeline-description" data-text-en="Estate surveying and valuation. Lagos Island, Lagos State, Nigeria." data-text-ar="المساحة والتقييم العقاري. جزيرة لاغوس، ولاية لاغوس، نيجيريا.">
+              Estate surveying and valuation. Lagos Island, Lagos State, Nigeria.
+            </p>
+            <div class="timeline-tags"><span class="tag">Estate Management</span><span class="tag">Valuation</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">January 2020 - February 2022</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Office Secretary" data-text-ar="سكرتير مكتب">Office Secretary</h3>
-              <div class="timeline-company">
-                <i class="fas fa-folder-open"></i>
-                A. C. Otegbulu &amp; Partners
-              </div>
-              <p class="timeline-description" data-text-en="Office administration, based at the University of Lagos." data-text-ar="إدارة مكتبية، في جامعة لاغوس.">
-                Office administration, based at the University of Lagos.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Administration</span>
-              </div>
-            </div>
-          </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">January 2020 - February 2022</span></div>
+            <h3 class="timeline-title" data-text-en="Office Secretary" data-text-ar="سكرتير مكتب">Office Secretary</h3>
+            <p class="timeline-company"><i class="fas fa-folder-open"></i> A. C. Otegbulu &amp; Partners</p>
+            <p class="timeline-description" data-text-en="Office administration, based at the University of Lagos." data-text-ar="إدارة مكتبية، في جامعة لاغوس.">
+              Office administration, based at the University of Lagos.
+            </p>
+            <div class="timeline-tags"><span class="tag">Administration</span></div>
+          </li>
 
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="timeline-content">
-              <div class="timeline-header">
-                <div class="timeline-year">February 2019 - May 2024</div>
-              </div>
-              <h3 class="timeline-title" data-text-en="Paint Contractor" data-text-ar="مقاول دهانات">Paint Contractor</h3>
-              <div class="timeline-company">
-                <i class="fas fa-paint-roller"></i>
-                Sandtex Paints
-              </div>
-              <p class="timeline-description" data-text-en="Supplying paint sourced from Nigeria and the UK, with warranties running from 20 to 50 years." data-text-ar="توريد دهانات من نيجيريا والمملكة المتحدة، بضمانات تمتد من 20 إلى 50 عاماً.">
-                Supplying paint sourced from Nigeria and the UK, with warranties running from 20 to 50 years.
-              </p>
-              <div class="timeline-tags">
-                <span class="tag">Contracting</span>
-              </div>
-            </div>
-          </div>
-        </div>
+          <li class="timeline-item">
+            <div class="timeline-header"><span class="timeline-year">February 2019 - May 2024</span></div>
+            <h3 class="timeline-title" data-text-en="Paint Contractor" data-text-ar="مقاول دهانات">Paint Contractor</h3>
+            <p class="timeline-company"><i class="fas fa-paint-roller"></i> Sandtex Paints</p>
+            <p class="timeline-description" data-text-en="Supplying paint sourced from Nigeria and the UK, with warranties running from 20 to 50 years." data-text-ar="توريد دهانات من نيجيريا والمملكة المتحدة، بضمانات تمتد من 20 إلى 50 عاماً.">
+              Supplying paint sourced from Nigeria and the UK, with warranties running from 20 to 50 years.
+            </p>
+            <div class="timeline-tags"><span class="tag">Contracting</span></div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section skills-section">
+    <!-- Education -->
+    <section id="education" class="section education-section">
       <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">04</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="Education" data-text-ar="التعليم">Education</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
-        </div>
+        <h2 class="section-title" data-text-en="Education" data-text-ar="التعليم">Education</h2>
 
-        <div class="skills-grid">
-          <div class="skill-category">
-            <div class="credential-heading">
-              <span class="subsection-number">04</span>
-              <h3 class="category-title" data-text-en="Education" data-text-ar="التعليم">Education</h3>
-            </div>
+        <div class="credentials-grid">
+          <div class="credential-group">
+            <h3 class="category-title" data-text-en="Education" data-text-ar="التعليم">Education</h3>
             <ul class="credential-list">
               <li class="credential-item">
                 <span class="credential-title" data-text-en="AI Native Engineer — Artificial Intelligence" data-text-ar="مهندس أصيل في الذكاء الاصطناعي — الذكاء الاصطناعي">AI Native Engineer &mdash; Artificial Intelligence</span>
@@ -906,62 +388,33 @@
             </ul>
           </div>
 
-          <div class="skill-category">
-            <div class="credential-heading">
-              <span class="subsection-number">05</span>
-              <h3 class="category-title" data-text-en="Certifications" data-text-ar="الشهادات">Certifications</h3>
-            </div>
+          <div class="credential-group">
+            <h3 class="category-title" data-text-en="Certifications" data-text-ar="الشهادات">Certifications</h3>
             <ul class="credential-list">
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="Certificate of Completion — 14G Zuri Training" data-text-ar="شهادة إتمام — تدريب 14G Zuri">Certificate of Completion &mdash; 14G Zuri Training</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="AfricaHacks Hackathon 2019" data-text-ar="هاكاثون AfricaHacks 2019">AfricaHacks Hackathon 2019</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="Fundamental Game Development — Maliyo Games" data-text-ar="أساسيات تطوير الألعاب — Maliyo Games">Fundamental Game Development &mdash; Maliyo Games</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="GAPMINDER" data-text-ar="‏GAPMINDER">GAPMINDER</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="Accounting Fundamentals" data-text-ar="أساسيات المحاسبة">Accounting Fundamentals</span>
-              </li>
+              <li class="credential-item"><span class="credential-title" data-text-en="Certificate of Completion — 14G Zuri Training" data-text-ar="شهادة إتمام — تدريب 14G Zuri">Certificate of Completion &mdash; 14G Zuri Training</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="AfricaHacks Hackathon 2019" data-text-ar="هاكاثون AfricaHacks 2019">AfricaHacks Hackathon 2019</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="Fundamental Game Development — Maliyo Games" data-text-ar="أساسيات تطوير الألعاب — Maliyo Games">Fundamental Game Development &mdash; Maliyo Games</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="GAPMINDER" data-text-ar="‏GAPMINDER">GAPMINDER</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="Accounting Fundamentals" data-text-ar="أساسيات المحاسبة">Accounting Fundamentals</span></li>
             </ul>
           </div>
 
-          <div class="skill-category">
-            <div class="credential-heading">
-              <span class="subsection-number">06</span>
-              <h3 class="category-title" data-text-en="Honors & Awards" data-text-ar="التكريمات والجوائز">Honors &amp; Awards</h3>
-            </div>
+          <div class="credential-group">
+            <h3 class="category-title" data-text-en="Honors & Awards" data-text-ar="التكريمات والجوائز">Honors &amp; Awards</h3>
             <ul class="credential-list">
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="ALCwithMICROSOFT 4AFrica" data-text-ar="‏ALCwithMICROSOFT 4AFrica">ALCwithMICROSOFT 4AFrica</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="Skills Lab 2021 at Andela" data-text-ar="مختبر المهارات 2021 في Andela">Skills Lab 2021 at Andela</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="shARE — Growing a new generation of leaders" data-text-ar="‏shARE — إعداد جيل جديد من القادة">shARE &mdash; Growing a new generation of leaders</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="Pan African Hackathon participant" data-text-ar="مشارك في الهاكاثون الأفريقي">Pan African Hackathon participant</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="GAD 2020 Cloud participant at Google" data-text-ar="مشارك في GAD 2020 السحابي لدى Google">GAD 2020 Cloud participant at Google</span>
-              </li>
-              <li class="credential-item">
-                <span class="credential-title" data-text-en="AfricaHacks 2020 participant" data-text-ar="مشارك في AfricaHacks 2020">AfricaHacks 2020 participant</span>
-              </li>
+              <li class="credential-item"><span class="credential-title" data-text-en="1st place, NASA Space Apps Challenge 2026 — Lagos (Team Omi)" data-text-ar="المركز الأول، تحدي ناسا Space Apps 2026 — لاغوس (فريق Omi)">1st place, NASA Space Apps Challenge 2026 &mdash; Lagos (Team Omi)</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="3rd place, Bimpe AI Hackathon 2026 (DIAL)" data-text-ar="المركز الثالث، هاكاثون Bimpe AI ‏2026 (DIAL)">3rd place, Bimpe AI Hackathon 2026 (DIAL)</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="ALCwithMICROSOFT 4AFrica" data-text-ar="‏ALCwithMICROSOFT 4AFrica">ALCwithMICROSOFT 4AFrica</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="Skills Lab 2021 at Andela" data-text-ar="مختبر المهارات 2021 في Andela">Skills Lab 2021 at Andela</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="shARE — Growing a new generation of leaders" data-text-ar="‏shARE — إعداد جيل جديد من القادة">shARE &mdash; Growing a new generation of leaders</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="Pan African Hackathon participant" data-text-ar="مشارك في الهاكاثون الأفريقي">Pan African Hackathon participant</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="GAD 2020 Cloud participant at Google" data-text-ar="مشارك في GAD 2020 السحابي لدى Google">GAD 2020 Cloud participant at Google</span></li>
+              <li class="credential-item"><span class="credential-title" data-text-en="AfricaHacks 2020 participant" data-text-ar="مشارك في AfricaHacks 2020">AfricaHacks 2020 participant</span></li>
             </ul>
           </div>
 
-          <div class="skill-category">
-            <div class="credential-heading">
-              <span class="subsection-number">07</span>
-              <h3 class="category-title" data-text-en="Languages" data-text-ar="اللغات">Languages</h3>
-            </div>
+          <div class="credential-group">
+            <h3 class="category-title" data-text-en="Languages" data-text-ar="اللغات">Languages</h3>
             <ul class="credential-list">
               <li class="credential-item">
                 <span class="credential-title" data-text-en="English" data-text-ar="الإنجليزية">English</span>
@@ -989,129 +442,317 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Hackathons -->
+    <section id="hackathons" class="section hackathons-section">
+      <div class="section-container">
+        <h2 class="section-title" data-text-en="Hackathons" data-text-ar="الهاكاثونات">Hackathons</h2>
+        <p class="section-intro" data-text-en="Two recent team results. The projects behind them are in the slideshow below." data-text-ar="نتيجتان حديثتان مع فرق العمل. والمشروعان وراءهما في العرض أدناه.">Two recent team results. The projects behind them are in the slideshow below.</p>
+
+        <div class="award-grid">
+          <article class="award-card">
+            <p class="award-place" data-text-en="1st place · Lagos Global Nominee" data-text-ar="المركز الأول · مرشّح لاغوس للمرحلة العالمية">1st place &middot; Lagos Global Nominee</p>
+            <h3 class="award-title" data-text-en="NASA International Space Apps Challenge 2026" data-text-ar="تحدي ناسا الدولي Space Apps ‏2026">NASA International Space Apps Challenge 2026</h3>
+            <p class="award-meta" data-text-en="Lagos local event · Team Omi · Omi AI" data-text-ar="الفعالية المحلية في لاغوس · فريق Omi · مشروع Omi AI">Lagos local event &middot; Team Omi &middot; Omi AI</p>
+            <p class="award-text" data-text-en="Our team won the Lagos event, organised by Space Bar Africa at Wema Bank Purple Academy, Ilupeju, where 16 teams presented. As Lagos' Global Nominee, Omi AI now goes forward to NASA's global judging, representing Nigeria." data-text-ar="فاز فريقنا بفعالية لاغوس التي نظّمتها Space Bar Africa في أكاديمية Wema Bank Purple بإيلوبيجو، حيث قدّم 16 فريقاً مشاريعهم. وبصفته مرشّح لاغوس للمرحلة العالمية، يتقدم Omi AI الآن إلى التحكيم العالمي لناسا ممثلاً نيجيريا.">Our team won the Lagos event, organised by Space Bar Africa at Wema Bank Purple Academy, Ilupeju, where 16 teams presented. As Lagos' Global Nominee, Omi AI now goes forward to NASA's global judging, representing Nigeria.</p>
+            <div class="award-links">
+              <a href="https://omi-ai-production.up.railway.app" target="_blank" rel="noopener noreferrer" class="text-link"><span data-text-en="Try Omi AI" data-text-ar="جرّب Omi AI">Try Omi AI</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a href="https://www.thecable.ng/team-omi-teamorange-named-lagos-nominees-for-2026-nasa-hackathon/" target="_blank" rel="noopener noreferrer" class="text-link"><span data-text-en="Read the news (TheCable)" data-text-ar="اقرأ الخبر (TheCable)">Read the news (TheCable)</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="award-card">
+            <p class="award-place" data-text-en="3rd place" data-text-ar="المركز الثالث">3rd place</p>
+            <h3 class="award-title" data-text-en="Bimpe AI Hackathon 2026" data-text-ar="هاكاثون Bimpe AI ‏2026">Bimpe AI Hackathon 2026</h3>
+            <p class="award-meta" data-text-en="Team project · DIAL · My part: project concept and testing" data-text-ar="مشروع فريق · DIAL · دوري: فكرة المشروع والاختبار">Team project &middot; DIAL &middot; My part: project concept and testing</p>
+            <p class="award-text" data-text-en="DIAL lets you finish a computer task with an ordinary phone call, built on BimpeAI's voice agents. The first workflow applies for a job: it drafts the email and CV, reads them back, and sends only the version you approve." data-text-ar="يتيح DIAL إنجاز مهمة حاسوبية بمكالمة هاتفية عادية، مبنياً على وكلاء BimpeAI الصوتيين. أول سير عمل هو التقدم لوظيفة: يكتب البريد والسيرة الذاتية، ويقرأهما عليك، ولا يرسل إلا النسخة التي توافق عليها.">DIAL lets you finish a computer task with an ordinary phone call, built on BimpeAI's voice agents. The first workflow applies for a job: it drafts the email and CV, reads them back, and sends only the version you approve.</p>
+            <div class="award-links">
+              <a href="https://dial.anasmasama.dev" target="_blank" rel="noopener noreferrer" class="text-link"><span data-text-en="Visit DIAL" data-text-ar="زيارة DIAL">Visit DIAL</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+              <a href="https://github.com/Anasabubakar/DIAL" target="_blank" rel="noopener noreferrer" class="text-link"><span data-text-en="Code on GitHub" data-text-ar="الكود على GitHub">Code on GitHub</span> <i class="fab fa-github"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
     <section id="projects" class="section projects-section">
       <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">08</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="Projects" data-text-ar="المشاريع">Projects</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
+        <h2 class="section-title" data-text-en="Projects" data-text-ar="المشاريع">Projects</h2>
+        <p class="section-intro" data-text-en="Eight things I've built, alone and with teams. Use the arrows, the dots or swipe." data-text-ar="ثمانية مشاريع بنيتها، بمفردي ومع فرق. استخدم الأسهم أو النقاط أو اسحب.">Eight things I've built, alone and with teams. Use the arrows, the dots or swipe.</p>
+        <p class="projects-note" data-text-en="Every project links to its live site. Where the code is public it is linked too; the private repositories I'll gladly open to you on request." data-text-ar="كل مشروع مرتبط بموقعه المباشر. وحيث يكون الكود عاماً فهو مرتبط أيضاً؛ أما المستودعات الخاصة فسأفتحها لك بكل سرور عند الطلب.">Every project links to its live site. Where the code is public it is linked too; the private repositories I'll gladly open to you on request.</p>
+      </div>
+
+      <div class="slider" id="projectSlider" aria-roledescription="carousel" aria-label="Projects">
+        <div class="slider-bar">
+          <p class="slider-status" id="sliderStatus" aria-live="off"></p>
+          <div class="slider-controls">
+            <button class="slider-btn" id="sliderPrev" type="button" aria-label="Previous project"><i class="fas fa-arrow-left flip-rtl"></i></button>
+            <div class="slider-dots" id="sliderDots" role="group" aria-label="Choose a project"></div>
+            <button class="slider-btn" id="sliderNext" type="button" aria-label="Next project"><i class="fas fa-arrow-right flip-rtl"></i></button>
+            <button class="slider-btn slider-play" id="sliderPlay" type="button" aria-label="Pause slideshow" aria-pressed="false"><i class="fas fa-pause"></i></button>
+          </div>
         </div>
+        <div class="slider-track" id="sliderTrack" tabindex="0">
 
-        <p class="projects-note" data-text-en="Live demos are linked on each project. Source repositories are private — get in touch and I'll gladly grant access on request." data-text-ar="الروابط المباشرة متاحة لكل مشروع. مستودعات الكود خاصة — تواصل معي وسأمنحك حق الوصول عند الطلب.">
-          Live demos are linked on each project. Source repositories are private &mdash; get in touch and I'll gladly grant access on request.
-        </p>
-
-        <div class="projects-grid">
-          <div class="project-card">
-            <a href="https://ghost-protocol-demo.onrender.com" target="_blank" rel="noopener noreferrer" class="project-image" title="Visit Ghost Protocol">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <span class="project-link" title="Visit live site">
-                    <i class="fas fa-external-link-alt"></i>
-                  </span>
-                </div>
-              </div>
-              <img class="project-shot" src="images/ghost-protocol.jpg" width="800" height="450" alt="Ghost Protocol home page: Reconstruct what happened, show the evidence, reveal what remains unknown" loading="lazy" onerror="this.remove()">
-              <div class="project-placeholder">
-                <i class="fas fa-fingerprint"></i>
-              </div>
+          <!-- 1. Kin -->
+          <article class="slide" aria-roledescription="slide" aria-label="1 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://kinmi.me" target="_blank" rel="noopener noreferrer" title="Visit kinmi.me">
+              <img src="images/kin.jpg" width="800" height="449" alt="Kin website: a little golden fox who helps with your day" loading="lazy">
             </a>
-            <div class="project-content">
-              <h3 class="project-title">Ghost Protocol</h3>
-              <p class="project-description" data-text-en="An evidence-intelligence tool that aligns fragmented sources — CCTV, door alarms, access logs, inventory events and witness statements — into one inspectable incident timeline. It hashes every file with SHA-256, detects clock offsets, flags contradictions with named rules, and labels each claim as Supported, Contradicted, Inferred or Unresolved so an inference is never shown as fact. Built with a team as a hackathon MVP: FastAPI backend, Next.js frontend, 150+ tests on every change." data-text-ar="أداة ذكاء أدلة تجمع المصادر المتفرقة — كاميرات المراقبة وأجهزة إنذار الأبواب وسجلات الدخول وأحداث المخزون وإفادات الشهود — في خط زمني واحد قابل للفحص للحادثة. تُجزّئ كل ملف بـ SHA-256، وتكتشف فروق التوقيت، وتُبرز التناقضات بقواعد مُسمّاة، وتصنّف كل ادعاء كمؤكَّد أو متناقض أو مُستنتَج أو غير محسوم حتى لا يُعرض الاستنتاج كحقيقة. بُنيت مع فريق كمشروع هاكاثون: خلفية FastAPI وواجهة Next.js، مع أكثر من 150 اختباراً عند كل تغيير.">
-                An evidence-intelligence tool that aligns fragmented sources &mdash; CCTV, door alarms, access logs, inventory events and witness statements &mdash; into one inspectable incident timeline. It hashes every file with SHA-256, detects clock offsets, flags contradictions with named rules, and labels each claim as Supported, Contradicted, Inferred or Unresolved so an inference is never shown as fact. Built with a team as a hackathon MVP: FastAPI backend, Next.js frontend, 150+ tests on every change.
-              </p>
-              <a href="https://ghost-protocol-demo.onrender.com" target="_blank" rel="noopener noreferrer" class="project-visit">
-                <span data-text-en="Try the guided demo" data-text-ar="جرّب العرض الإرشادي">Try the guided demo</span>
-                <i class="fas fa-arrow-right"></i>
-              </a>
-              <div class="project-tags">
-                <span class="tag">FastAPI</span>
-                <span class="tag">Next.js</span>
-                <span class="tag">Python</span>
-                <span class="tag">SHA-256</span>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="React Native (Expo) app with a Kotlin native module; chats and memories stay encrypted on the phone. A Fastify API on Railway with PostgreSQL handles sign-in, credits and the AI relay, and the website is a static site on Vercel." data-text-ar="تطبيق React Native (Expo) مع وحدة Kotlin أصلية؛ تبقى المحادثات والذكريات مشفّرة على الهاتف. تتولى واجهة Fastify على Railway مع PostgreSQL تسجيل الدخول والرصيد وتمرير طلبات الذكاء الاصطناعي، والموقع ثابت على Vercel.">React Native (Expo) app with a Kotlin native module; chats and memories stay encrypted on the phone. A Fastify API on Railway with PostgreSQL handles sign-in, credits and the AI relay, and the website is a static site on Vercel.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="Unit tests and TypeScript type checks for the app and the server run in GitHub Actions on every push and pull request." data-text-ar="تعمل اختبارات الوحدات وفحص أنواع TypeScript للتطبيق والخادم عبر GitHub Actions مع كل دفع وطلب دمج.">Unit tests and TypeScript type checks for the app and the server run in GitHub Actions on every push and pull request.</p>
+              </div>
               </div>
             </div>
-          </div>
-
-          <div class="project-card">
-            <a href="https://konfirm.onrender.com" target="_blank" rel="noopener noreferrer" class="project-image" title="Visit Kon-firm">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <span class="project-link" title="Visit live site">
-                    <i class="fas fa-external-link-alt"></i>
-                  </span>
-                </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Solo project · Android app + website" data-text-ar="مشروع فردي · تطبيق أندرويد + موقع ويب">Solo project &middot; Android app + website</p>
+              <h3 class="slide-title">Kin</h3>
+              <p class="slide-concept" data-text-en="A pet fox that lives on your phone and helps with your day. It reads and drafts your email, plans your calendar, replies to chats and answers to “Hey Kin”, and always asks before anything involving money or private data." data-text-ar="ثعلب أليف يعيش على هاتفك ويساعدك في يومك. يقرأ بريدك ويكتب مسودات الردود، وينظّم تقويمك، ويرد على المحادثات، ويستجيب لعبارة «Hey Kin»، ويستأذنك دائماً قبل أي شيء يتعلق بالمال أو البيانات الخاصة.">A pet fox that lives on your phone and helps with your day. It reads and drafts your email, plans your calendar, replies to chats and answers to &ldquo;Hey Kin&rdquo;, and always asks before anything involving money or private data.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Designed and built everything alone: the Android app, the native overlay, the API and the kinmi.me website." data-text-ar="صمّمت وبنيت كل شيء بمفردي: تطبيق أندرويد، والطبقة العائمة الأصلية، والواجهة البرمجية، وموقع kinmi.me.">Designed and built everything alone: the Android app, the native overlay, the API and the kinmi.me website.</li>
+                  <li data-text-en="Wrote the pet engine (hunger, energy, moods, growth stages) and the assistant logic: tools, on-device memory and an always-ask-first policy." data-text-ar="كتبت محرك الحيوان الأليف (الجوع والطاقة والمزاج ومراحل النمو) ومنطق المساعد: الأدوات، والذاكرة على الجهاز، وسياسة الاستئذان أولاً.">Wrote the pet engine (hunger, energy, moods, growth stages) and the assistant logic: tools, on-device memory and an always-ask-first policy.</li>
+                  <li data-text-en="Built a Kotlin module for the floating fox and the screen-off “Hey Kin” wake word, plus Gmail and Calendar sign-in and credits paid through Paystack and Google Play Billing." data-text-ar="بنيت وحدة Kotlin للثعلب العائم ولكلمة التنبيه «Hey Kin» والشاشة مطفأة، إضافة إلى تسجيل الدخول إلى Gmail والتقويم ورصيد مدفوع عبر Paystack وGoogle Play Billing.">Built a Kotlin module for the floating fox and the screen-off &ldquo;Hey Kin&rdquo; wake word, plus Gmail and Calendar sign-in and credits paid through Paystack and Google Play Billing.</li>
+                </ul>
               </div>
-              <img class="project-shot" src="images/konfirm.jpg" width="1400" height="771" alt="Kon-firm home page showing the New Season fashion banner and the Monnify payment guarantee" loading="lazy" onerror="this.remove()">
-              <div class="project-placeholder">
-                <i class="fas fa-store"></i>
-              </div>
-            </a>
-            <div class="project-content">
-              <h3 class="project-title">Kon-firm</h3>
-              <p class="project-description" data-text-en="A Nigerian e-commerce store for fashion, gadgets and everyday essentials. Customers sign up with a WhatsApp number instead of a registration form, and every payment is verified through Monnify before an order is released — card details never touch the server. Includes voucher codes, VAT-inclusive totals, and free Lagos delivery over ₦50,000." data-text-ar="متجر إلكتروني نيجيري للأزياء والأجهزة والمستلزمات اليومية. يسجّل العملاء برقم واتساب بدلاً من نموذج تسجيل، ويتم التحقق من كل عملية دفع عبر Monnify قبل تسليم الطلب — بيانات البطاقة لا تمر عبر الخادم إطلاقاً. يشمل أكواد الخصم وإجمالياً شاملاً للضريبة وتوصيلاً مجانياً في لاغوس للطلبات فوق 50,000 نيرة.">
-                A Nigerian e-commerce store for fashion, gadgets and everyday essentials. Customers sign up with a WhatsApp number instead of a registration form, and every payment is verified through Monnify before an order is released &mdash; card details never touch the server. Includes voucher codes, VAT-inclusive totals, and free Lagos delivery over &#8358;50,000.
-              </p>
-              <a href="https://konfirm.onrender.com" target="_blank" rel="noopener noreferrer" class="project-visit">
-                <span data-text-en="Visit konfirm.onrender.com" data-text-ar="زيارة konfirm.onrender.com">Visit konfirm.onrender.com</span>
-                <i class="fas fa-arrow-right"></i>
-              </a>
-              <div class="project-tags">
-                <span class="tag">Go</span>
-                <span class="tag">Monnify</span>
-                <span class="tag">WhatsApp</span>
-                <span class="tag">E-Commerce</span>
+              <div class="slide-tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Kotlin</span><span class="tag">TypeScript</span><span class="tag">Fastify</span><span class="tag">PostgreSQL</span></div>
+              <div class="slide-links">
+                <a href="https://kinmi.me" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live site" data-text-ar="الموقع المباشر">Live site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-card">
-            <a href="https://scoopng.up.railway.app" target="_blank" rel="noopener noreferrer" class="project-image" title="Visit Scoop">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <span class="project-link" title="Visit live site">
-                    <i class="fas fa-external-link-alt"></i>
-                  </span>
-                </div>
-              </div>
-              <img class="project-shot" src="images/scoop.jpg" width="1400" height="682" alt="Scoop home page showing the Belle full, on the go headline and a Nigerian meal" loading="lazy" onerror="this.remove()">
-              <div class="project-placeholder">
-                <i class="fas fa-utensils"></i>
-              </div>
+          <!-- 2. NURU -->
+          <article class="slide" aria-roledescription="slide" aria-label="2 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://web-production-fd530.up.railway.app" target="_blank" rel="noopener noreferrer" title="Visit NURU">
+              <img src="images/nuru.jpg" width="800" height="449" alt="NURU home page: your money, explained in your language" loading="lazy">
             </a>
-            <div class="project-content">
-              <h3 class="project-title">Scoop</h3>
-              <p class="project-description" data-text-en="&ldquo;Belle full, on the go&rdquo; — a lunch ordering and delivery service bringing hot Nigerian meals to Learn2Earn fellows in Yaba, Lagos. Registration and order updates run through WhatsApp, with live order tracking, real-time chat with admins, floor and seat delivery, and subscription plans payable by transfer, cash, or deduction from fellowship earnings." data-text-ar="«بطن ممتلئة، وأنت في طريقك» — خدمة طلب وتوصيل غداء تقدّم وجبات نيجيرية ساخنة لزملاء Learn2Earn في يابا، لاغوس. يتم التسجيل وتحديثات الطلب عبر واتساب، مع تتبع مباشر للطلب، ومحادثة فورية مع الإدارة، وتوصيل حسب الطابق والمقعد، وخطط اشتراك تُدفع بالتحويل أو نقداً أو بالخصم من أرباح الزمالة.">
-                &ldquo;Belle full, on the go&rdquo; &mdash; a lunch ordering and delivery service bringing hot Nigerian meals to Learn2Earn fellows in Yaba, Lagos. Registration and order updates run through WhatsApp, with live order tracking, real-time chat with admins, floor and seat delivery, and subscription plans payable by transfer, cash, or deduction from fellowship earnings.
-              </p>
-              <a href="https://scoopng.up.railway.app" target="_blank" rel="noopener noreferrer" class="project-visit">
-                <span data-text-en="Visit scoopng.up.railway.app" data-text-ar="زيارة scoopng.up.railway.app">Visit scoopng.up.railway.app</span>
-                <i class="fas fa-arrow-right"></i>
-              </a>
-              <div class="project-tags">
-                <span class="tag">Go</span>
-                <span class="tag">WhatsApp</span>
-                <span class="tag">Bank Transfer</span>
-                <span class="tag">Live Tracking</span>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="React + Vite web and Expo mobile clients talk to a Go API on PostgreSQL. A separate Python FastAPI service writes the AI answers and falls back to templates. Web, API, AI and database run as separate Railway services, monitored with Sentry and UptimeRobot." data-text-ar="يتواصل عميلا الويب (React + Vite) والجوال (Expo) مع واجهة Go فوق PostgreSQL. وتكتب خدمة Python FastAPI منفصلة إجابات الذكاء الاصطناعي مع الرجوع إلى قوالب جاهزة. تعمل خدمات الويب والواجهة والذكاء الاصطناعي وقاعدة البيانات منفصلة على Railway، مع مراقبة عبر Sentry وUptimeRobot.">React + Vite web and Expo mobile clients talk to a Go API on PostgreSQL. A separate Python FastAPI service writes the AI answers and falls back to templates. Web, API, AI and database run as separate Railway services, monitored with Sentry and UptimeRobot.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="CI runs go vet and Go tests for the API, pytest for the AI service and a production build of the web app on every change." data-text-ar="يشغّل التكامل المستمر go vet واختبارات Go للواجهة، وpytest لخدمة الذكاء الاصطناعي، وبناءً إنتاجياً لتطبيق الويب مع كل تغيير.">CI runs go vet and Go tests for the API, pytest for the AI service and a production build of the web app on every change.</p>
+              </div>
               </div>
             </div>
-          </div>
-
-          <div class="project-card">
-            <a href="https://codepen.io/Bolaji99/pen/paEyYM" target="_blank" rel="noopener noreferrer" class="project-image" title="View on CodePen">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <span class="project-link" title="View on CodePen">
-                    <i class="fab fa-codepen"></i>
-                  </span>
-                </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Team project · I lead the build · Web + mobile" data-text-ar="مشروع فريق · أقود عملية البناء · ويب + جوال">Team project &middot; I lead the build &middot; Web + mobile</p>
+              <h3 class="slide-title">NURU</h3>
+              <p class="slide-concept" data-text-en="An AI financial copilot that banks embed in their own apps. It reads a customer's linked accounts and explains where the money goes, what is coming up and how to save more, in English, Yorùbá, Igbo and Hausa. The bank keeps the customer and every transaction." data-text-ar="مساعد مالي بالذكاء الاصطناعي تدمجه البنوك في تطبيقاتها. يقرأ حسابات العميل المرتبطة ويشرح أين يذهب المال وما القادم وكيف يدّخر أكثر، بالإنجليزية واليوروبا والإيغبو والهوسا. ويبقى العميل وكل معاملة لدى البنك.">An AI financial copilot that banks embed in their own apps. It reads a customer's linked accounts and explains where the money goes, what is coming up and how to save more, in English, Yor&ugrave;b&aacute;, Igbo and Hausa. The bank keeps the customer and every transaction.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Lead a team of eight and wrote most of the code (282 of 287 commits), splitting tasks so no two pull requests touch the same file." data-text-ar="أقود فريقاً من ثمانية أشخاص وكتبت معظم الكود (282 من أصل 287 إيداعاً)، مع تقسيم المهام بحيث لا يعدّل طلبا دمج الملف نفسه.">Lead a team of eight and wrote most of the code (282 of 287 commits), splitting tasks so no two pull requests touch the same file.</li>
+                  <li data-text-en="Built the Go API: OTP and passkey sign-in, accounts, analytics, transfers, business tools and chat encrypted per user with AES-256-GCM." data-text-ar="بنيت واجهة Go البرمجية: الدخول برمز لمرة واحدة ومفاتيح المرور، والحسابات، والتحليلات، والتحويلات، وأدوات الأعمال، ومحادثة مشفّرة لكل مستخدم بـ AES-256-GCM.">Built the Go API: OTP and passkey sign-in, accounts, analytics, transfers, business tools and chat encrypted per user with AES-256-GCM.</li>
+                  <li data-text-en="Built the React web app, the Expo mobile app and the Python AI service, with guardrails that allow money questions only, mask account numbers and reject any naira figure that is not in the data." data-text-ar="بنيت تطبيق الويب بـ React وتطبيق الجوال بـ Expo وخدمة الذكاء الاصطناعي بـ Python، مع ضوابط لا تسمح إلا بالأسئلة المالية، وتُخفي أرقام الحسابات، وترفض أي مبلغ بالنيرة غير موجود في البيانات.">Built the React web app, the Expo mobile app and the Python AI service, with guardrails that allow money questions only, mask account numbers and reject any naira figure that is not in the data.</li>
+                </ul>
               </div>
+              <div class="slide-tags"><span class="tag">Go</span><span class="tag">React</span><span class="tag">Expo</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span></div>
+              <div class="slide-links">
+                <a href="https://web-production-fd530.up.railway.app" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live demo" data-text-ar="العرض المباشر">Live demo</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Omi AI -->
+          <article class="slide" aria-roledescription="slide" aria-label="3 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://omi-ai-production.up.railway.app" target="_blank" rel="noopener noreferrer" title="Visit Omi AI">
+              <img src="images/omi-ai.jpg" width="800" height="449" alt="Omi AI home page: know the weather today, understand the climate of tomorrow" loading="lazy">
+            </a>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="Flask app with API blueprints over one shared analysis engine (pandas, SciPy, pymannkendall). Data comes from NASA POWER (MERRA-2) and GPM IMERG through Giovanni and is cached. Gemini only words answers from computed results, with a built-in explainer as fallback. Hosted on Railway." data-text-ar="تطبيق Flask بمخططات واجهة برمجية فوق محرك تحليل واحد مشترك (pandas وSciPy وpymannkendall). تأتي البيانات من NASA POWER ‏(MERRA-2) وGPM IMERG عبر Giovanni وتُخزَّن مؤقتاً. يقتصر دور Gemini على صياغة الإجابات من النتائج المحسوبة، مع شارح مدمج احتياطي. مستضاف على Railway.">Flask app with API blueprints over one shared analysis engine (pandas, SciPy, pymannkendall). Data comes from NASA POWER (MERRA-2) and GPM IMERG through Giovanni and is cached. Gemini only words answers from computed results, with a built-in explainer as fallback. Hosted on Railway.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="A pytest suite that mocks NASA POWER, so every test runs offline and gives the same answer each time." data-text-ar="مجموعة اختبارات pytest تحاكي NASA POWER، فتعمل كل الاختبارات دون اتصال وتعطي النتيجة نفسها في كل مرة.">A pytest suite that mocks NASA POWER, so every test runs offline and gives the same answer each time.</p>
+              </div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Team Omi · NASA Space Apps 2026 · 1st place, Lagos" data-text-ar="فريق Omi · تحدي ناسا Space Apps 2026 · المركز الأول، لاغوس">Team Omi &middot; NASA Space Apps 2026 &middot; 1st place, Lagos</p>
+              <h3 class="slide-title">Omi AI</h3>
+              <p class="slide-concept" data-text-en="Nigeria's weather and climate assistant. It pairs live forecasts and alerts with trend analysis of 45 years of NASA records for Lagos and Edo, through a dashboard, a text assistant and a voice assistant." data-text-ar="مساعد الطقس والمناخ في نيجيريا. يجمع بين التوقعات والتنبيهات المباشرة وتحليل اتجاهات 45 عاماً من سجلات ناسا لولايتي لاغوس وإيدو، عبر لوحة معلومات ومساعد نصي ومساعد صوتي.">Nigeria's weather and climate assistant. It pairs live forecasts and alerts with trend analysis of 45 years of NASA records for Lagos and Edo, through a dashboard, a text assistant and a voice assistant.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Built the NASA POWER data engine and fixed the statistics: linear regression, Sen's slope and Mann-Kendall with autocorrelation correction." data-text-ar="بنيت محرك بيانات NASA POWER وأصلحت التحليل الإحصائي: الانحدار الخطي، وميل Sen، واختبار Mann-Kendall مع تصحيح الارتباط الذاتي.">Built the NASA POWER data engine and fixed the statistics: linear regression, Sen's slope and Mann-Kendall with autocorrelation correction.</li>
+                  <li data-text-en="Connected the text and voice assistants to the analysis engine, wired the frontend to the backend with charts, and merged the data team's GPM IMERG satellite rainfall source." data-text-ar="ربطت المساعدَين النصي والصوتي بمحرك التحليل، ووصلت الواجهة الأمامية بالخلفية مع الرسوم البيانية، ودمجت مصدر أمطار الأقمار الصناعية GPM IMERG من فريق البيانات.">Connected the text and voice assistants to the analysis engine, wired the frontend to the backend with charts, and merged the data team's GPM IMERG satellite rainfall source.</li>
+                  <li data-text-en="Designed version 2: a new design system, a world-map region picker, regional comparison and Trend Detective pages, and live weather. I wrote 13 of the project's 17 commits." data-text-ar="صمّمت الإصدار الثاني: نظام تصميم جديد، واختيار المنطقة من خريطة العالم، وصفحات المقارنة الإقليمية و«محقق الاتجاهات»، والطقس المباشر. كتبت 13 من أصل 17 إيداعاً في المشروع.">Designed version 2: a new design system, a world-map region picker, regional comparison and Trend Detective pages, and live weather. I wrote 13 of the project's 17 commits.</li>
+                </ul>
+              </div>
+              <div class="slide-tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">pandas</span><span class="tag">SciPy</span><span class="tag">NASA POWER</span><span class="tag">Gemini</span></div>
+              <div class="slide-links">
+                <a href="https://omi-ai-production.up.railway.app" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live site" data-text-ar="الموقع المباشر">Live site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/SannaVanna/Omi-AI-NASA-space-apps-project" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-ghost"><span data-text-en="Code" data-text-ar="الكود">Code</span> <i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Ghost Protocol -->
+          <article class="slide" aria-roledescription="slide" aria-label="4 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://ghost-protocol-demo.onrender.com" target="_blank" rel="noopener noreferrer" title="Visit Ghost Protocol">
+              <img src="images/ghost-protocol.jpg" width="800" height="450" alt="Ghost Protocol home page: reconstruct what happened, show the evidence, reveal what remains unknown" loading="lazy">
+            </a>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="Next.js (App Router, TypeScript) frontend and a Python FastAPI backend with Pydantic contracts. The rules live in plain Python services, separate from the HTTP routes, so they can be unit-tested. One Docker container on Render: Next.js is public and FastAPI stays private." data-text-ar="واجهة أمامية بـ Next.js ‏(App Router وTypeScript) وخلفية Python FastAPI بعقود Pydantic. تعيش القواعد في خدمات Python بسيطة منفصلة عن مسارات HTTP لتسهيل اختبارها. حاوية Docker واحدة على Render: ‏Next.js عامة وFastAPI خاصة.">Next.js (App Router, TypeScript) frontend and a Python FastAPI backend with Pydantic contracts. The rules live in plain Python services, separate from the HTTP routes, so they can be unit-tested. One Docker container on Render: Next.js is public and FastAPI stays private.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="150+ pytest and Vitest tests run on every pull request, including known-answer tests against the seeded demo case and a blind-test case the engine was not built around." data-text-ar="أكثر من 150 اختبار pytest وVitest تعمل مع كل طلب دمج، منها اختبارات بإجابات معروفة على حالة العرض، وحالة اختبار أعمى لم يُبنَ المحرك حولها.">150+ pytest and Vitest tests run on every pull request, including known-answer tests against the seeded demo case and a blind-test case the engine was not built around.</p>
+              </div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Team build · Lead engineer" data-text-ar="بناء جماعي · المهندس الرئيسي">Team build &middot; Lead engineer</p>
+              <h3 class="slide-title">Ghost Protocol</h3>
+              <p class="slide-concept" data-text-en="An evidence tool for investigators. It lines up CCTV, door alarms, access logs, inventory events and witness statements into one incident timeline, and labels every claim Supported, Contradicted, Inferred or Unresolved so a guess is never shown as fact." data-text-ar="أداة أدلة للمحققين. ترتّب لقطات كاميرات المراقبة وإنذارات الأبواب وسجلات الدخول وأحداث المخزون وإفادات الشهود في خط زمني واحد للحادثة، وتصنّف كل ادعاء كمؤكَّد أو متناقض أو مُستنتَج أو غير محسوم حتى لا يُعرض التخمين كحقيقة.">An evidence tool for investigators. It lines up CCTV, door alarms, access logs, inventory events and witness statements into one incident timeline, and labels every claim Supported, Contradicted, Inferred or Unresolved so a guess is never shown as fact.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Led a team of seven: set the architecture, split the tasks and merged everyone's work (190 of 215 commits)." data-text-ar="قدت فريقاً من سبعة أشخاص: وضعت البنية، وقسّمت المهام، ودمجت عمل الجميع (190 من أصل 215 إيداعاً).">Led a team of seven: set the architecture, split the tasks and merged everyone's work (190 of 215 commits).</li>
+                  <li data-text-en="Built the evidence engine: SHA-256 hashing of every file, clock-offset detection from events two sources share, and conflict rules with stable IDs." data-text-ar="بنيت محرك الأدلة: تجزئة كل ملف بـ SHA-256، واكتشاف فروق التوقيت من الأحداث المشتركة بين مصدرين، وقواعد تعارض بمعرّفات ثابتة.">Built the evidence engine: SHA-256 hashing of every file, clock-offset detection from events two sources share, and conflict rules with stable IDs.</li>
+                  <li data-text-en="Designed the workstation in Figma and built it in Next.js: timeline, conflict inspector, hypothesis comparison, report builder and audit trail." data-text-ar="صمّمت محطة العمل في Figma وبنيتها بـ Next.js: الخط الزمني، وفاحص التعارضات، ومقارنة الفرضيات، ومنشئ التقارير، وسجل التدقيق.">Designed the workstation in Figma and built it in Next.js: timeline, conflict inspector, hypothesis comparison, report builder and audit trail.</li>
+                </ul>
+              </div>
+              <div class="slide-tags"><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Docker</span></div>
+              <div class="slide-links">
+                <a href="https://ghost-protocol-demo.onrender.com" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Try the guided demo" data-text-ar="جرّب العرض الإرشادي">Try the guided demo</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/Ghost-Protocol-Team-1A/Ghost-Protocol" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-ghost"><span data-text-en="Code" data-text-ar="الكود">Code</span> <i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. DIAL -->
+          <article class="slide" aria-roledescription="slide" aria-label="5 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://dial.anasmasama.dev" target="_blank" rel="noopener noreferrer" title="Visit DIAL">
+              <img src="images/dial.jpg" width="800" height="449" alt="DIAL home page: your computer is one phone call away" loading="lazy">
+            </a>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="A pnpm monorepo: a Next.js web app, a Fastify + Zod API that serves the BimpeAI voice tools, and a Node worker that claims durable jobs from Postgres to draft, render the PDF and send. Approval is tied to an HMAC token over the exact content, so any change invalidates it. Supabase with row-level security on every table." data-text-ar="مستودع أحادي بـ pnpm: تطبيق ويب Next.js، وواجهة Fastify + Zod تخدم أدوات BimpeAI الصوتية، وعامل Node يلتقط مهاماً دائمة من Postgres لكتابة المسودة وإنشاء ملف PDF والإرسال. ترتبط الموافقة برمز HMAC على المحتوى نفسه، فيُبطلها أي تغيير. Supabase مع أمان على مستوى الصفوف في كل جدول.">A pnpm monorepo: a Next.js web app, a Fastify + Zod API that serves the BimpeAI voice tools, and a Node worker that claims durable jobs from Postgres to draft, render the PDF and send. Approval is tied to an HMAC token over the exact content, so any change invalidates it. Supabase with row-level security on every table.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="35 unit and API tests, 9 Playwright end-to-end tests on desktop and mobile, and a live email sent through the real pipeline." data-text-ar="35 اختبار وحدة وواجهة برمجية، و9 اختبارات Playwright شاملة على سطح المكتب والجوال، وإرسال بريد حقيقي عبر المسار الفعلي.">35 unit and API tests, 9 Playwright end-to-end tests on desktop and mobile, and a live email sent through the real pipeline.</p>
+              </div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Team project · 3rd place, Bimpe AI hackathon" data-text-ar="مشروع فريق · المركز الثالث، هاكاثون Bimpe AI">Team project &middot; 3rd place, Bimpe AI hackathon</p>
+              <h3 class="slide-title">DIAL</h3>
+              <p class="slide-concept" data-text-en="Finish a computer task with an ordinary phone call. The first workflow is a job application: you call, DIAL prepares a tailored email and CV, reads back the recipient and the changes, takes revisions, and sends the exact version you approved, once." data-text-ar="أنجز مهمة حاسوبية بمكالمة هاتفية عادية. أول سير عمل هو التقدم لوظيفة: تتصل، فيُعدّ DIAL بريداً وسيرة ذاتية مخصّصين، ويقرأ عليك المستلم والتغييرات، ويأخذ تعديلاتك، ثم يرسل النسخة التي وافقت عليها بالضبط، مرة واحدة فقط.">Finish a computer task with an ordinary phone call. The first workflow is a job application: you call, DIAL prepares a tailored email and CV, reads back the recipient and the changes, takes revisions, and sends the exact version you approved, once.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Project concept: the idea of doing a computer task with one phone call, starting with job applications." data-text-ar="فكرة المشروع: إنجاز مهمة حاسوبية بمكالمة هاتفية واحدة، بدءاً بطلبات التوظيف.">Project concept: the idea of doing a computer task with one phone call, starting with job applications.</li>
+                  <li data-text-en="Testing: checked the flow from the call to the approved, sent application." data-text-ar="الاختبار: تحققت من سير العمل من المكالمة حتى إرسال الطلب بعد الموافقة عليه.">Testing: checked the flow from the call to the approved, sent application.</li>
+                  <li data-text-en="Built with my hackathon team; teammate Anas Abubakar maintains the repository." data-text-ar="بُني مع فريقي في الهاكاثون؛ ويتولى زميلي أنس أبوبكر صيانة المستودع.">Built with my hackathon team; teammate Anas Abubakar maintains the repository.</li>
+                </ul>
+              </div>
+              <div class="slide-tags"><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Fastify</span><span class="tag">PostgreSQL</span><span class="tag">Supabase</span><span class="tag">BimpeAI</span></div>
+              <div class="slide-links">
+                <a href="https://dial.anasmasama.dev" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live site" data-text-ar="الموقع المباشر">Live site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/Anasabubakar/DIAL" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-ghost"><span data-text-en="Code" data-text-ar="الكود">Code</span> <i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Kon-firm -->
+          <article class="slide" aria-roledescription="slide" aria-label="6 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://konfirm.onrender.com" target="_blank" rel="noopener noreferrer" title="Visit Kon-firm">
+              <img src="images/konfirm.jpg" width="1400" height="771" alt="Kon-firm home page showing the New Season fashion banner and the Monnify payment guarantee" loading="lazy">
+            </a>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="One Go binary with the frontend embedded, so the API and the pages ship together on one origin. PostgreSQL (pgx) holds products, orders and an idempotency ledger. No web framework, no ORM and no frontend build step. Deployed on Render." data-text-ar="ملف Go تنفيذي واحد تُضمَّن فيه الواجهة الأمامية، فتُشحن الواجهة البرمجية والصفحات معاً على أصل واحد. تحفظ PostgreSQL ‏(pgx) المنتجات والطلبات ودفتر منع التكرار. بلا إطار ويب ولا ORM ولا خطوة بناء للواجهة. منشور على Render.">One Go binary with the frontend embedded, so the API and the pages ship together on one origin. PostgreSQL (pgx) holds products, orders and an idempotency ledger. No web framework, no ORM and no frontend build step. Deployed on Render.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="42 Go test functions, including a captured Monnify sandbox response, Monnify's real webhook payload, an HMAC check against an independent implementation, and 8 concurrent webhook replays that must credit once." data-text-ar="42 دالة اختبار بـ Go، منها استجابة حقيقية ملتقطة من بيئة Monnify التجريبية، وحمولة إشعار Monnify الفعلية، وفحص HMAC مقابل تنفيذ مستقل، و8 إعادات متزامنة للإشعار يجب أن تُحتسب مرة واحدة.">42 Go test functions, including a captured Monnify sandbox response, Monnify's real webhook payload, an HMAC check against an independent implementation, and 8 concurrent webhook replays that must credit once.</p>
+              </div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="My build · API Conference Lagos 2026 developer challenge" data-text-ar="من بنائي · تحدي المطورين في API Conference Lagos ‏2026">My build &middot; API Conference Lagos 2026 developer challenge</p>
+              <h3 class="slide-title">Kon-firm</h3>
+              <p class="slide-concept" data-text-en="A Nigerian e-commerce store for fashion, gadgets and everyday essentials. Customers sign up with a WhatsApp number instead of a registration form, and every payment is verified through Monnify before an order is released — card details never touch the server. Includes voucher codes, VAT-inclusive totals, and free Lagos delivery over ₦50,000." data-text-ar="متجر إلكتروني نيجيري للأزياء والأجهزة والمستلزمات اليومية. يسجّل العملاء برقم واتساب بدلاً من نموذج تسجيل، ويتم التحقق من كل عملية دفع عبر Monnify قبل تسليم الطلب — بيانات البطاقة لا تمر عبر الخادم إطلاقاً. يشمل أكواد الخصم وإجمالياً شاملاً للضريبة وتوصيلاً مجانياً في لاغوس للطلبات فوق 50,000 نيرة.">A Nigerian e-commerce store for fashion, gadgets and everyday essentials. Customers sign up with a WhatsApp number instead of a registration form, and every payment is verified through Monnify before an order is released &mdash; card details never touch the server. Includes voucher codes, VAT-inclusive totals, and free Lagos delivery over &#8358;50,000.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Built the store and the Go backend (49 of 50 commits), so the web store and the shop counter share one stock count and one ledger." data-text-ar="بنيت المتجر والخلفية بـ Go ‏(49 من أصل 50 إيداعاً)، ليتشارك المتجر الإلكتروني ونقطة البيع في المحل مخزوناً واحداً ودفتراً واحداً.">Built the store and the Go backend (49 of 50 commits), so the web store and the shop counter share one stock count and one ledger.</li>
+                  <li data-text-en="Integrated Monnify and made the Monnify API the source of truth: if a payment webhook fails, the order still settles by asking Monnify directly." data-text-ar="دمجت Monnify وجعلت واجهته البرمجية مصدر الحقيقة: إذا فشل إشعار الدفع، يُسوّى الطلب مع ذلك بسؤال Monnify مباشرة.">Integrated Monnify and made the Monnify API the source of truth: if a payment webhook fails, the order still settles by asking Monnify directly.</li>
+                  <li data-text-en="Made webhook handling idempotent so a replayed payment is credited exactly once." data-text-ar="جعلت معالجة الإشعارات متكررة الأمان بحيث تُحتسب الدفعة المعاد إرسالها مرة واحدة فقط.">Made webhook handling idempotent so a replayed payment is credited exactly once.</li>
+                </ul>
+              </div>
+              <div class="slide-tags"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">Monnify</span><span class="tag">WhatsApp</span><span class="tag">E-Commerce</span></div>
+              <div class="slide-links">
+                <a href="https://konfirm.onrender.com" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live site" data-text-ar="الموقع المباشر">Live site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/Bolajiomo99/Kon-firm" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-ghost"><span data-text-en="Code" data-text-ar="الكود">Code</span> <i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Scoop -->
+          <article class="slide" aria-roledescription="slide" aria-label="7 / 8">
+            <div class="slide-side">
+            <a class="slide-media" href="https://scoopng.up.railway.app" target="_blank" rel="noopener noreferrer" title="Visit Scoop">
+              <img src="images/scoop.jpg" width="1400" height="682" alt="Scoop home page showing the Belle full, on the go headline and a Nigerian meal" loading="lazy">
+            </a>
+              <div class="slide-aside">
+              <div class="slide-block">
+                <h4 data-text-en="Architecture" data-text-ar="البنية">Architecture</h4>
+                <p data-text-en="A Go standard-library web server with server-rendered HTML, CSS and JavaScript and a pure-Go SQLite database. Live updates use Server-Sent Events instead of WebSockets: no extra dependency, they pass through Railway's proxy and they reconnect on their own. Hosted on Railway." data-text-ar="خادم ويب بمكتبة Go القياسية مع HTML وCSS وJavaScript تُعرض من الخادم، وقاعدة بيانات SQLite مكتوبة بـ Go بالكامل. تعتمد التحديثات المباشرة على Server-Sent Events بدلاً من WebSockets: بلا اعتماديات إضافية، وتعبر وكيل Railway، وتعيد الاتصال تلقائياً. مستضاف على Railway.">A Go standard-library web server with server-rendered HTML, CSS and JavaScript and a pure-Go SQLite database. Live updates use Server-Sent Events instead of WebSockets: no extra dependency, they pass through Railway's proxy and they reconnect on their own. Hosted on Railway.</p>
+              </div>
+              <div class="slide-block">
+                <h4 data-text-en="Testing" data-text-ar="الاختبار">Testing</h4>
+                <p data-text-en="Go handler tests and a smoke test that renders the pages." data-text-ar="اختبارات Go للمعالجات واختبار سريع يعرض الصفحات.">Go handler tests and a smoke test that renders the pages.</p>
+              </div>
+              </div>
+            </div>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Solo project · built for a food service in Yaba" data-text-ar="مشروع فردي · بُني لخدمة طعام في يابا">Solo project &middot; built for a food service in Yaba</p>
+              <h3 class="slide-title">Scoop</h3>
+              <p class="slide-concept" data-text-en="&ldquo;Belle full, on the go&rdquo; — a lunch ordering and delivery service bringing hot Nigerian meals to Learn2Earn fellows in Yaba, Lagos. Registration and order updates run through WhatsApp, with live order tracking, real-time chat with admins, floor and seat delivery, and subscription plans payable by transfer, cash, or deduction from fellowship earnings." data-text-ar="«بطن ممتلئة، وأنت في طريقك» — خدمة طلب وتوصيل غداء تقدّم وجبات نيجيرية ساخنة لزملاء Learn2Earn في يابا، لاغوس. يتم التسجيل وتحديثات الطلب عبر واتساب، مع تتبع مباشر للطلب، ومحادثة فورية مع الإدارة، وتوصيل حسب الطابق والمقعد، وخطط اشتراك تُدفع بالتحويل أو نقداً أو بالخصم من أرباح الزمالة.">&ldquo;Belle full, on the go&rdquo; &mdash; a lunch ordering and delivery service bringing hot Nigerian meals to Learn2Earn fellows in Yaba, Lagos. Registration and order updates run through WhatsApp, with live order tracking, real-time chat with admins, floor and seat delivery, and subscription plans payable by transfer, cash, or deduction from fellowship earnings.</p>
+              <div class="slide-block">
+                <h4 data-text-en="What I did" data-text-ar="ما قمت به">What I did</h4>
+                <ul>
+                  <li data-text-en="Replaced the business's Google Form with a real site: WhatsApp-number sign-up, daily or subscription orders, add-ons and a live order total." data-text-ar="استبدلت نموذج Google الخاص بالنشاط بموقع حقيقي: التسجيل برقم واتساب، وطلبات يومية أو باشتراك، وإضافات، وإجمالي مباشر للطلب.">Replaced the business's Google Form with a real site: WhatsApp-number sign-up, daily or subscription orders, add-ons and a live order total.</li>
+                  <li data-text-en="Built order tracking from Received to Ready, receipt upload with payment confirmation, and real-time chat between customer and admin." data-text-ar="بنيت تتبع الطلب من «تم الاستلام» حتى «جاهز»، ورفع الإيصال مع تأكيد الدفع، ومحادثة فورية بين العميل والإدارة.">Built order tracking from Received to Ready, receipt upload with payment confirmation, and real-time chat between customer and admin.</li>
+                  <li data-text-en="Built the admin dashboard for orders, statuses, receipts and the menu." data-text-ar="بنيت لوحة الإدارة للطلبات والحالات والإيصالات وقائمة الطعام.">Built the admin dashboard for orders, statuses, receipts and the menu.</li>
+                </ul>
+              </div>
+              <div class="slide-tags"><span class="tag">Go</span><span class="tag">SQLite</span><span class="tag">SSE</span><span class="tag">WhatsApp</span><span class="tag">Bank Transfer</span></div>
+              <div class="slide-links">
+                <a href="https://scoopng.up.railway.app" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="Live site" data-text-ar="الموقع المباشر">Live site</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. 3D Cube -->
+          <article class="slide" aria-roledescription="slide" aria-label="8 / 8">
+            <a class="slide-media slide-media-cube" href="https://codepen.io/Bolaji99/pen/paEyYM" target="_blank" rel="noopener noreferrer" title="View on CodePen">
               <div class="cube-scene" id="cubeScene">
                 <div class="cubes" aria-hidden="true">
                   <div class="cube" data-cube="111">
@@ -1467,158 +1108,108 @@
                   </div>
                 </div>
               </div>
-              <div class="project-placeholder">
-                <i class="fas fa-cube"></i>
-              </div>
             </a>
-            <div class="project-content">
-              <h3 class="project-title" data-text-en="3D Cube Animation" data-text-ar="رسوم مكعبات ثلاثية الأبعاد">3D Cube Animation</h3>
-              <p class="project-description" data-text-en="Twenty-seven cubes in a 3×3×3 grid, flipping and casting soft shadows — built entirely with SCSS and CSS 3D transforms. No JavaScript and no WebGL: every face is a rotated div, the stagger comes from generated per-cube animation delays, and the shadows are layered blurred pseudo-elements. Shadows can be toggled with a pure-CSS checkbox." data-text-ar="سبعة وعشرون مكعباً في شبكة 3×3×3، تنقلب وتُلقي ظلالاً ناعمة — مبنية بالكامل بـ SCSS وتحويلات CSS ثلاثية الأبعاد. بلا جافاسكربت وبلا WebGL: كل وجه عبارة عن div مُدار، والتتابع ناتج عن تأخيرات حركة مولّدة لكل مكعب، والظلال عناصر زائفة مموّهة متراكبة. يمكن تبديل الظلال عبر مربع اختيار بـ CSS خالص.">
-                Twenty-seven cubes in a 3&times;3&times;3 grid, flipping and casting soft shadows &mdash; built entirely with SCSS and CSS 3D transforms. No JavaScript and no WebGL: every face is a rotated div, the stagger comes from generated per-cube animation delays, and the shadows are layered blurred pseudo-elements. Shadows can be toggled with a pure-CSS checkbox.
-              </p>
-              <a href="https://codepen.io/Bolaji99/pen/paEyYM" target="_blank" rel="noopener noreferrer" class="project-visit">
-                <span data-text-en="View on CodePen" data-text-ar="عرض على CodePen">View on CodePen</span>
-                <i class="fas fa-arrow-right"></i>
-              </a>
-              <div class="project-tags">
-                <span class="tag">SCSS</span>
-                <span class="tag">CSS 3D</span>
-                <span class="tag">Animation</span>
+            <div class="slide-body">
+              <p class="slide-kicker" data-text-en="Solo · CodePen experiment" data-text-ar="فردي · تجربة على CodePen">Solo &middot; CodePen experiment</p>
+              <h3 class="slide-title" data-text-en="3D Cube Animation" data-text-ar="رسوم مكعبات ثلاثية الأبعاد">3D Cube Animation</h3>
+              <p class="slide-concept" data-text-en="Twenty-seven cubes in a 3×3×3 grid, flipping and casting soft shadows — built entirely with SCSS and CSS 3D transforms. No JavaScript and no WebGL: every face is a rotated div, the stagger comes from generated per-cube animation delays, and the shadows are layered blurred pseudo-elements. Shadows can be toggled with a pure-CSS checkbox." data-text-ar="سبعة وعشرون مكعباً في شبكة 3×3×3، تنقلب وتُلقي ظلالاً ناعمة — مبنية بالكامل بـ SCSS وتحويلات CSS ثلاثية الأبعاد. بلا جافاسكربت وبلا WebGL: كل وجه عبارة عن div مُدار، والتتابع ناتج عن تأخيرات حركة مولّدة لكل مكعب، والظلال عناصر زائفة مموّهة متراكبة. يمكن تبديل الظلال عبر مربع اختيار بـ CSS خالص.">Twenty-seven cubes in a 3&times;3&times;3 grid, flipping and casting soft shadows &mdash; built entirely with SCSS and CSS 3D transforms. No JavaScript and no WebGL: every face is a rotated div, the stagger comes from generated per-cube animation delays, and the shadows are layered blurred pseudo-elements. Shadows can be toggled with a pure-CSS checkbox.</p>
+              <div class="slide-tags"><span class="tag">SCSS</span><span class="tag">CSS 3D</span><span class="tag">Animation</span></div>
+              <div class="slide-links">
+                <a href="https://codepen.io/Bolaji99/pen/paEyYM" target="_blank" rel="noopener noreferrer" class="link-btn"><span data-text-en="View on CodePen" data-text-ar="عرض على CodePen">View on CodePen</span> <i class="fab fa-codepen"></i></a>
               </div>
             </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills-section">
+      <div class="section-container">
+        <h2 class="section-title" data-text-en="Skills" data-text-ar="المهارات">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="category-title" data-text-en="AI & Intelligent Systems" data-text-ar="الذكاء الاصطناعي والأنظمة الذكية">AI &amp; Intelligent Systems</h3>
+            <p class="category-description" data-text-en="Designing practical AI features and data-informed software that can be integrated into reliable products." data-text-ar="تصميم ميزات ذكاء اصطناعي عملية وبرمجيات مبنية على البيانات يمكن دمجها في منتجات موثوقة.">Designing practical AI features and data-informed software that can be integrated into reliable products.</p>
+            <ul class="skill-chips">
+              <li class="skill-chip"><span class="skill-name">Python</span></li>
+              <li class="skill-chip"><span class="skill-name" data-text-en="AI Integration" data-text-ar="دمج الذكاء الاصطناعي">AI Integration</span></li>
+              <li class="skill-chip"><span class="skill-name" data-text-en="Data Analysis" data-text-ar="تحليل البيانات">Data Analysis</span></li>
+              <li class="skill-chip"><span class="skill-name" data-text-en="Data Structures" data-text-ar="هياكل البيانات">Data Structures</span></li>
+            </ul>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="project-link" title="View Project">
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a href="#contact" class="project-link" title="Request repository access">
-                    <i class="fas fa-lock"></i>
-                  </a>
-                </div>
-              </div>
-              <div class="project-placeholder">
-                <i class="fas fa-shopping-cart"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title" data-text-en="E-Commerce Platform" data-text-ar="منصة التجارة الإلكترونية">E-Commerce Platform</h3>
-              <p class="project-description" data-text-en="A complete e-commerce platform with payment integration and advanced inventory management." data-text-ar="منصة تجارة إلكترونية كاملة مع تكامل الدفع وإدارة المخزون المتقدمة.">
-                A complete e-commerce platform with payment integration and advanced inventory management.
-              </p>
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">MongoDB</span>
-              </div>
-            </div>
+          <div class="skill-category">
+            <h3 class="category-title" data-text-en="Frontend Engineering" data-text-ar="هندسة الواجهة الأمامية">Frontend Engineering</h3>
+            <p class="category-description" data-text-en="Building accessible, responsive interfaces with clear state, reusable components and a strong user experience." data-text-ar="بناء واجهات سهلة الوصول ومتجاوبة بمكونات قابلة لإعادة الاستخدام وتجربة مستخدم قوية.">Building accessible, responsive interfaces with clear state, reusable components and a strong user experience.</p>
+            <ul class="skill-chips">
+              <li class="skill-chip"><span class="skill-name">React</span></li>
+              <li class="skill-chip"><span class="skill-name">TypeScript</span></li>
+              <li class="skill-chip"><span class="skill-name">Next.js</span></li>
+              <li class="skill-chip"><span class="skill-name">Vue.js</span></li>
+            </ul>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="project-link" title="View Project">
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a href="#contact" class="project-link" title="Request repository access">
-                    <i class="fas fa-lock"></i>
-                  </a>
-                </div>
-              </div>
-              <div class="project-placeholder">
-                <i class="fas fa-tasks"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title" data-text-en="Task Management App" data-text-ar="تطبيق إدارة المهام">Task Management App</h3>
-              <p class="project-description" data-text-en="A web application for task management with real-time synchronization and modern design." data-text-ar="تطبيق ويب لإدارة المهام مع مزامنة فورية وتصميم عصري.">
-                A web application for task management with real-time synchronization and modern design.
-              </p>
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">Firebase</span>
-                <span class="tag">TypeScript</span>
-              </div>
-            </div>
+          <div class="skill-category">
+            <h3 class="category-title" data-text-en="Backend" data-text-ar="الخلفية">Backend</h3>
+            <p class="category-description" data-text-en="Developing APIs and server-side services with attention to performance, maintainability and data integrity." data-text-ar="تطوير واجهات برمجية وخدمات خلفية مع الاهتمام بالأداء وقابلية الصيانة وسلامة البيانات.">Developing APIs and server-side services with attention to performance, maintainability and data integrity.</p>
+            <ul class="skill-chips">
+              <li class="skill-chip"><span class="skill-name">Go (Golang)</span></li>
+              <li class="skill-chip"><span class="skill-name">Python</span></li>
+              <li class="skill-chip"><span class="skill-name">Node.js</span></li>
+              <li class="skill-chip"><span class="skill-name">Express</span></li>
+              <li class="skill-chip"><span class="skill-name">MongoDB</span></li>
+              <li class="skill-chip"><span class="skill-name">PostgreSQL</span></li>
+            </ul>
           </div>
 
-          <div class="project-card">
-            <div class="project-image">
-              <div class="project-overlay">
-                <div class="project-links">
-                  <a href="#" class="project-link" title="View Project">
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                  <a href="#contact" class="project-link" title="Request repository access">
-                    <i class="fas fa-lock"></i>
-                  </a>
-                </div>
-              </div>
-              <div class="project-placeholder">
-                <i class="fas fa-blog"></i>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title" data-text-en="Blog Platform" data-text-ar="منصة المدونة">Blog Platform</h3>
-              <p class="project-description" data-text-en="A modern blog platform with CMS features and beautiful UI design." data-text-ar="منصة مدونة حديثة مع ميزات CMS وتصميم واجهة مستخدم جميل.">
-                A modern blog platform with CMS features and beautiful UI design.
-              </p>
-              <div class="project-tags">
-                <span class="tag">Next.js</span>
-                <span class="tag">Prisma</span>
-                <span class="tag">PostgreSQL</span>
-              </div>
-            </div>
+          <div class="skill-category">
+            <h3 class="category-title" data-text-en="Cloud, DevOps & Tools" data-text-ar="السحابة وDevOps والأدوات">Cloud, DevOps &amp; Tools</h3>
+            <p class="category-description" data-text-en="Using dependable tooling and Linux-based workflows to ship, test and operate software with confidence." data-text-ar="استخدام أدوات موثوقة وسير عمل مبني على Linux لتطوير البرمجيات واختبارها وتشغيلها بثقة.">Using dependable tooling and Linux-based workflows to ship, test and operate software with confidence.</p>
+            <ul class="skill-chips">
+              <li class="skill-chip"><span class="skill-name" data-text-en="Data Structures" data-text-ar="هياكل البيانات">Data Structures</span></li>
+              <li class="skill-chip"><span class="skill-name">Linux</span></li>
+              <li class="skill-chip"><span class="skill-name">Bash</span></li>
+              <li class="skill-chip"><span class="skill-name">Git</span></li>
+              <li class="skill-chip"><span class="skill-name">Docker</span></li>
+              <li class="skill-chip"><span class="skill-name">AWS</span></li>
+              <li class="skill-chip"><span class="skill-name">Figma</span></li>
+              <li class="skill-chip"><span class="skill-name">Cybersecurity</span></li>
+              <li class="skill-chip"><span class="skill-name">DevOps</span></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section id="contact" class="section contact-section">
       <div class="section-container">
-        <div class="section-header">
-          <span class="section-number">09</span>
-          <h2 class="section-title">
-            <span class="title-bracket">&lt;</span>
-            <span class="title-text" data-text-en="Contact" data-text-ar="التواصل">Contact</span>
-            <span class="title-bracket">/&gt;</span>
-          </h2>
-          <div class="section-line"></div>
-        </div>
+        <h2 class="section-title" data-text-en="Contact" data-text-ar="التواصل">Contact</h2>
 
         <div class="contact-content">
           <div class="contact-info">
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fas fa-envelope"></i>
-              </div>
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
               <div class="contact-details">
-                <h4 class="contact-label" data-text-en="Email" data-text-ar="البريد الإلكتروني">Email</h4>
+                <h3 class="contact-label" data-text-en="Email" data-text-ar="البريد الإلكتروني">Email</h3>
                 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bolajijimoh8@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-value">bolajijimoh8@gmail.com</a>
               </div>
             </div>
-
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fas fa-phone"></i>
-              </div>
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
               <div class="contact-details">
-                <h4 class="contact-label" data-text-en="Phone" data-text-ar="الهاتف">Phone</h4>
-                <a href="tel:+2348124940975" class="contact-value">+234 812 494 0975</a>
+                <h3 class="contact-label" data-text-en="Phone" data-text-ar="الهاتف">Phone</h3>
+                <a href="tel:+2348124940975" class="contact-value" dir="ltr">+234 812 494 0975</a>
               </div>
             </div>
-
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fas fa-map-marker-alt"></i>
-              </div>
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
               <div class="contact-details">
-                <h4 class="contact-label" data-text-en="Location" data-text-ar="الموقع">Location</h4>
+                <h3 class="contact-label" data-text-en="Location" data-text-ar="الموقع">Location</h3>
                 <span class="contact-value" data-text-en="Lagos, Nigeria" data-text-ar="لاغوس، نيجيريا">Lagos, Nigeria</span>
               </div>
             </div>
@@ -1626,20 +1217,20 @@
 
           <form class="contact-form" id="contactForm">
             <div class="form-group">
-              <input type="text" class="form-input" placeholder="Name" data-placeholder-en="Name" data-placeholder-ar="الاسم" required>
+              <input type="text" name="name" class="form-input" placeholder="Name" aria-label="Name" data-placeholder-en="Name" data-placeholder-ar="الاسم" required>
             </div>
             <div class="form-group">
-              <input type="email" class="form-input" placeholder="Email" data-placeholder-en="Email" data-placeholder-ar="البريد الإلكتروني" required>
+              <input type="email" name="email" class="form-input" placeholder="Email" aria-label="Email" data-placeholder-en="Email" data-placeholder-ar="البريد الإلكتروني" required>
             </div>
             <div class="form-group">
-              <input type="text" class="form-input" placeholder="Subject" data-placeholder-en="Subject" data-placeholder-ar="الموضوع" required>
+              <input type="text" name="subject" class="form-input" placeholder="Subject" aria-label="Subject" data-placeholder-en="Subject" data-placeholder-ar="الموضوع" required>
             </div>
             <div class="form-group">
-              <textarea class="form-input form-textarea" rows="5" placeholder="Message" data-placeholder-en="Message" data-placeholder-ar="الرسالة" required></textarea>
+              <textarea name="message" class="form-input form-textarea" rows="5" placeholder="Message" aria-label="Message" data-placeholder-en="Message" data-placeholder-ar="الرسالة" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary btn-submit">
               <span data-text-en="Send Message" data-text-ar="إرسال الرسالة">Send Message</span>
-              <i class="fas fa-paper-plane"></i>
+              <i class="fas fa-paper-plane flip-rtl"></i>
             </button>
           </form>
         </div>
@@ -1647,51 +1238,28 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="main-footer">
     <div class="footer-container">
-      <div class="footer-content">
-        <div class="footer-text-wrapper">
-          <p class="footer-text">
-            <span class="footer-copyright" data-text-en="© 2026 Bolaji Jimoh Adigun" data-text-ar="© 2026 بولاجي جيمو أديغون">© 2026 Bolaji Jimoh Adigun</span>
-            <span class="footer-divider">•</span>
-            <span class="footer-built" data-text-en="Built with passion and code" data-text-ar="صُنع بشغف وبالكود">Built with passion and code</span>
-          </p>
-          <p class="footer-author">
-            <span class="footer-by-text" data-text-en="by" data-text-ar="بواسطة">by</span>
-            <a href="https://bolajijs.dev" rel="noopener noreferrer" class="footer-author-link">
-              <i class="fas fa-code"></i>
-              <span>Bolajijs</span>
-            </a>
-          </p>
-        </div>
-        <div class="footer-social">
-          <a href="https://www.linkedin.com/in/bolajijimoh" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://github.com/bolajiomo99" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://x.com/bolajijimoh83" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="X (Twitter)">
-            <i class="fab fa-twitter"></i>
-          </a>
-          <a href="https://medium.com/@bolajijimoh8" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="Medium">
-            <i class="fab fa-medium"></i>
-          </a>
-        </div>
+      <p class="footer-text">
+        <span class="footer-copyright" data-text-en="© 2026 Bolaji Jimoh Adigun" data-text-ar="© 2026 بولاجي جيمو أديغون">© 2026 Bolaji Jimoh Adigun</span>
+        <span class="footer-divider" aria-hidden="true">·</span>
+        <span class="footer-built" data-text-en="Built with passion and code" data-text-ar="صُنع بشغف وبالكود">Built with passion and code</span>
+        <span class="footer-divider" aria-hidden="true">·</span>
+        <span class="footer-by-text" data-text-en="by" data-text-ar="بواسطة">by</span>
+        <a href="https://bolajijs.dev" class="footer-author-link">Bolajijs</a>
+      </p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/bolajijimoh" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/bolajiomo99" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://x.com/bolajijimoh83" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="X (Twitter)" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+        <a href="https://medium.com/@bolajijimoh8" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="Medium" aria-label="Medium"><i class="fab fa-medium"></i></a>
+        <a href="#home" class="footer-scroll-up"><i class="fas fa-arrow-up"></i> <span data-text-en="Scroll Up" data-text-ar="انتقل للأعلى">Scroll Up</span></a>
       </div>
-      <a href="#home" class="footer-scroll-up" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-        <span data-text-en="Scroll Up" data-text-ar="انتقل للأعلى">Scroll Up</span>
-      </a>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-  <!-- Motion One loaded dynamically -->
-  <script src="js/animations.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
+  <script src="js/site.js?v=2"></script>
 </body>
 
 </html>

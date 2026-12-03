@@ -1,6 +1,6 @@
 const AppState = {
   currentLang: "en",
-  currentTheme: "dark",
+  currentTheme: "light",
   currentSection: "home",
   isMenuOpen: false,
   isLoaded: false
@@ -234,17 +234,13 @@ function initFormHandlers() {
 
 function handleFormSubmit(e) {
   e.preventDefault();
-  const formData = new FormData(e.target);
-  const data = Object.fromEntries(formData);
-  console.log("Form submitted:", data);
-
-  const message =
-    AppState.currentLang === "ar"
-      ? "تم إرسال الرسالة بنجاح!"
-      : "Message sent successfully!";
-
-  alert(message);
-  e.target.reset();
+  const data = Object.fromEntries(new FormData(e.target));
+  const body = `${data.message}\n\n${data.name}\n${data.email}`;
+  const url =
+    "mailto:bolajijimoh8@gmail.com" +
+    `?subject=${encodeURIComponent(data.subject)}` +
+    `&body=${encodeURIComponent(body)}`;
+  window.location.href = url;
 }
 
 function initMobileMenu() {
@@ -278,51 +274,6 @@ function toggleMobileMenu() {
 
   if (menuToggle) {
     menuToggle.classList.toggle("active", AppState.isMenuOpen);
+    menuToggle.setAttribute("aria-expanded", String(AppState.isMenuOpen));
   }
 }
-
-function generateParticles() {
-  const particlesContainer = document.getElementById("particles");
-  if (!particlesContainer) return;
-
-  const codeSymbols = [
-    "{",
-    "}",
-    "[",
-    "]",
-    "(",
-    ")",
-    "<",
-    ">",
-    "/",
-    "*",
-    "=",
-    "+",
-    "-",
-    ";",
-    ":",
-    "&",
-    "|",
-    "%",
-    "$",
-    "#",
-    "@"
-  ];
-  const particleCount = 20;
-
-  for (let i = 0; i < particleCount; i++) {
-    const particle = document.createElement("div");
-    particle.className = "particle";
-    particle.textContent =
-      codeSymbols[Math.floor(Math.random() * codeSymbols.length)];
-    particle.style.left = Math.random() * 100 + "%";
-    particle.style.animationDelay = Math.random() * 15 + "s";
-    particle.style.animationDuration = 10 + Math.random() * 10 + "s";
-    particlesContainer.appendChild(particle);
-  }
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-  generateParticles();
-});
-
