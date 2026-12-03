@@ -116,6 +116,8 @@ function toggleTheme() {
 function setTheme(theme) {
   AppState.currentTheme = theme;
   document.body.setAttribute("data-theme", theme);
+  const bar = document.querySelector('meta[name="theme-color"]');
+  if (bar) bar.setAttribute("content", theme === "dark" ? "#0a0a0a" : "#ffffff");
   updateThemeUI();
 }
 

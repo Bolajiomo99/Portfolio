@@ -16,9 +16,14 @@
   --serif: var(--sans);
   --arabic: "Tajawal", "Helvetica Neue", Arial, sans-serif;
 
-  --container: 1120px;
+  --container: 1600px;
+  --gutter: clamp(16px, 4vw, 72px);
+  --peek: clamp(0px, 3vw, 64px);
+  --pad-l: max(var(--gutter), env(safe-area-inset-left));
+  --pad-r: max(var(--gutter), env(safe-area-inset-right));
   --radius: 10px;
   --header-h: 68px;
+  --safe-top: env(safe-area-inset-top);
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -44,12 +49,14 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: var(--header-h);
+  scroll-padding-top: calc(var(--header-h) + var(--safe-top));
+  -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
@@ -135,9 +142,13 @@ button {
 .section-container,
 .hero-container,
 .nav-container,
-.footer-container {
-  width: min(100% - 48px, var(--container));
+.footer-container,
+.slider-bar {
+  width: 100%;
+  max-width: calc(var(--container) + 2 * var(--gutter));
   margin-inline: auto;
+  padding-left: var(--pad-l);
+  padding-right: var(--pad-r);
 }
 
 /* ---------- Header ---------- */
@@ -146,7 +157,8 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  height: var(--header-h);
+  height: calc(var(--header-h) + var(--safe-top));
+  padding-top: var(--safe-top);
   background: var(--bg);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease);
@@ -317,7 +329,11 @@ button {
 /* ---------- Hero ---------- */
 
 .hero-section {
-  padding: 72px 0 96px;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h) - var(--safe-top));
+  display: flex;
+  align-items: center;
+  padding: 56px 0 72px;
 }
 
 .hero-container {
@@ -336,7 +352,7 @@ button {
 .hero-name {
   font-family: var(--serif);
   font-weight: 700;
-  font-size: clamp(2.6rem, 6.2vw, 4.6rem);
+  font-size: clamp(2.3rem, 6vw, 5.4rem);
   line-height: 1.04;
   letter-spacing: -0.025em;
 }
@@ -838,7 +854,7 @@ body[data-lang="ar"] .fact dt {
 }
 
 .slider {
-  --slide-w: min(1040px, calc(100vw - 48px));
+  --slide-w: min(1400px, calc(100vw - 2 * var(--gutter) - 2 * var(--peek)));
   margin-top: 32px;
 }
 
@@ -849,7 +865,7 @@ body[data-lang="ar"] .fact dt {
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
-  padding: 28px max(24px, calc((100% - var(--slide-w)) / 2));
+  padding: 28px max(var(--gutter), calc((100% - var(--slide-w)) / 2));
   scrollbar-width: none;
 }
 
@@ -864,6 +880,7 @@ body[data-lang="ar"] .fact dt {
 .slide {
   flex: 0 0 var(--slide-w);
   scroll-snap-align: center;
+  scroll-snap-stop: always;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
   gap: 32px;
@@ -1016,8 +1033,6 @@ body[data-lang="ar"] .slide-block h4 {
 }
 
 .slider-bar {
-  width: min(100% - 48px, var(--container));
-  margin-inline: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1173,6 +1188,7 @@ a.contact-value:hover {
   width: 100%;
   padding: 13px 16px;
   font: inherit;
+  font-size: max(16px, 1rem);
   color: var(--text);
   background: var(--card);
   border: 1px solid var(--line);
@@ -1202,7 +1218,7 @@ a.contact-value:hover {
 
 .main-footer {
   border-top: 1px solid var(--line);
-  padding: 28px 0;
+  padding: 28px 0 max(28px, calc(env(safe-area-inset-bottom) + 16px));
 }
 
 .footer-container {
@@ -1271,12 +1287,14 @@ a.contact-value:hover {
 
   .nav-menu {
     position: absolute;
-    top: var(--header-h);
+    top: calc(var(--header-h) + var(--safe-top));
     inset-inline: 0;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
-    padding: 8px 24px 20px;
+    max-height: calc(100svh - var(--header-h) - var(--safe-top));
+    overflow-y: auto;
+    padding: 8px var(--pad-r) 20px var(--pad-l);
     background: var(--bg);
     border-bottom: 1px solid var(--line);
     visibility: hidden;
@@ -1308,7 +1326,8 @@ a.contact-value:hover {
   }
 
   .hero-section {
-    padding: 48px 0 72px;
+    min-height: 0;
+    padding: 40px 0 64px;
   }
 
   .slide {
@@ -1347,16 +1366,44 @@ a.contact-value:hover {
   }
 
   .slider {
-    --slide-w: calc(100vw - 40px);
+    --slide-w: calc(100vw - 2 * var(--gutter));
   }
 
   .slider-track {
     gap: 12px;
-    padding-inline: 20px;
+    padding-left: var(--pad-l);
+    padding-right: var(--pad-r);
   }
 
-  .slider-bar {
-    width: calc(100% - 40px);
+  .social-icon,
+  .footer-social-link {
+    min-width: 44px;
+    height: 44px;
+  }
+
+  .lang-toggle,
+  .theme-toggle,
+  .menu-toggle {
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .hero-focus {
+    gap: 4px 18px;
+  }
+
+  .hero-focus li + li::before {
+    content: none;
+  }
+
+  .text-link,
+  a.contact-value,
+  .nav-brand,
+  .footer-author-link,
+  .footer-scroll-up {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .slider-dots {
@@ -1378,6 +1425,82 @@ a.contact-value:hover {
   .footer-container {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Laptops and desktops: spread out instead of leaving empty margins. */
+@media (min-width: 1200px) {
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .timeline {
+    max-width: none;
+  }
+
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    column-gap: 48px;
+  }
+
+  .timeline-item > * {
+    grid-column: 2;
+    max-width: 78ch;
+  }
+
+  .timeline-item > .timeline-header {
+    grid-column: 1;
+    grid-row: 1 / span 12;
+    align-self: start;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 4px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .credentials-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .section {
+    padding: 112px 0;
+  }
+}
+
+/* Phones turned sideways: don't force the hero to fill a short screen. */
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero-section {
+    min-height: 0;
+  }
+}
+
+/* Small phones (iPhone SE, older Androids). */
+@media (max-width: 380px) {
+  .hero-buttons .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .about-stats {
+    gap: 8px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .slide {
+    padding: 14px;
+  }
+
+  .credential-group,
+  .skill-category,
+  .award-card,
+  .hero-card {
+    padding: 20px;
   }
 }
 
